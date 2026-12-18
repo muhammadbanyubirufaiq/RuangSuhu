@@ -83,7 +83,9 @@ File sumber berasal dari paket Case Based pengguna:
 - `ruangsuhu/sample_data.py`: 7 baris sintetis dari Case Based.
 - `ruangsuhu/simulator.py`: data sintetis kontinu, ID SIM- dan waktu UTC saat diproduksi.
 
-Sumber PLEIAData: Martínez Ibarra, González-Vidal, Skarmeta Gómez. *PLEIAData: consumption, HVAC (Heating, Ventilation, and Air Conditioning), and indoor environmental quality data from a university building*. DOI dataset: https://doi.org/10.5281/zenodo.7620136 ; artikel: https://doi.org/10.1038/s41597-023-02023-3 . Periksa ketentuan lisensi sumber sebelum distribusi publik.
+**Atribusi dan lisensi dataset.** Sampel dan metadata berasal dari *PLEIAData* oleh Antonio Martínez Ibarra, Aurora González-Vidal, dan Antonio Skarmeta Gómez (Universidad de Murcia). Sumber: [rekaman dataset di Zenodo](https://doi.org/10.5281/zenodo.7620136) dan [artikel pendamping](https://doi.org/10.1038/s41597-023-02023-3). Lisensi dataset: [Creative Commons Attribution (CC BY), tercantum pada metadata OpenAIRE](https://explore.openaire.eu/search/dataset?pid=10.5281%2Fzenodo.7433380).
+
+Repositori ini menyertakan cuplikan 10.000 baris suhu dan metadata relasi sensor, bukan arsip PLEIAData lengkap. `data/baseline.json` berisi 1.000 baris yang dipilih melalui penyaringan dan dikemas ulang sebagai JSON. Atribusi dan lisensi ini berlaku untuk materi PLEIAData, bukan untuk kode RuangSuhu atau data sintetis.
 
 Data baseline, historical, synthetic, stream dipisahkan dengan kolom source. **Jangan menjumlahkan baseline dengan historical sebagai sampel unik**, karena baseline merupakan bagian dari historical. Dashboard Pipeline menghitung delivery dari semua sumber untuk monitoring proses, bukan jumlah kejadian PLEIAData unik.
 
