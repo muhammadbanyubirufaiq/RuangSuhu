@@ -1,0 +1,163 @@
+name: ruangsuhu-v3
+x-app: &app
+  build: .
+  image: ruangsuhu-pipeline:3.0
+  init: true
+  restart: unless-stopped
+x-db-env: &db-env
+  DB_HOST: postgres
+  NO_PROXY: "localhost,127.0.0.1,api,postgres,kafka,prefect,grafana"
+  no_proxy: "localhost,127.0.0.1,api,postgres,kafka,prefect,grafana"
+  DB_NAME: ruangsuhu
+  DB_USER: rs_writer
+  DB_PASSWORD: ${DB_WRITER_PASSWORD:?Run setup first}
+  SPARK_MASTER: "local[2]"
+  SPARK_DRIVER_MEMORY: 768m
+  SPARK_LOCAL_IP: 127.0.0.1
+  SPARK_LOCAL_HOSTNAME: localhost
+services:
+  postgres:
+    image: postgres:16.9
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ruangsuhu
+      POSTGRES_USER: rs_admin
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run setup first}
+      DB_WRITER_PASSWORD: ${DB_WRITER_PASSWORD:?Run setup first}
+      DB_READER_PASSWORD: ${DB_READER_PASSWORD:?Run setup first}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./postgres/init.sh:/docker-entrypoint-initdb.d/01-init.sh:ro
+      - ./postgres/schema.sql:/schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U rs_admin -d ruangsuhu"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+    mem_limit: 768m
+  kafka:
+    image: apache/kafka:3.9.2
+    restart: unless-stopped
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092,CONTROLLER://0.0.0.0:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_NUM_PARTITIONS: 1
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_LOG_RETENTION_HOURS: 72
+      KAFKA_HEAP_OPTS: "-Xms256m -Xmx512m"
+      CLUSTER_ID: "MkU3OEVBNTcwNTJENDM2Qk"
+    volumes:
+      - kafka-data:/var/lib/kafka/data
+    healthcheck:
+      test: ["CMD-SHELL", "KAFKA_HEAP_OPTS='-Xms64m -Xmx192m' /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list >/dev/null 2>&1"]
+      interval: 15s
+      timeout: 12s
+      retries: 15
+    mem_limit: 1200m
+  api:
+    <<: *app
+    command: ["python", "-m", "ruangsuhu.api"]
+    environment:
+      API_TOKEN: ${API_TOKEN:?Run setup first}
+    ports:
+      - "127.0.0.1:5000:5000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5000/health', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+    mem_limit: 256m
+  prefect:
+    <<: *app
+    command: ["prefect", "server", "start", "--host", "0.0.0.0"]
+    environment:
+      PREFECT_HOME: /prefect
+      PREFECT_SERVER_ANALYTICS_ENABLED: "false"
+      PREFECT_API_URL: http://127.0.0.1:4200/api
+      PREFECT_SERVER_API_AUTH_STRING: "admin:${PREFECT_PASSWORD:?Run setup first}"
+    volumes:
+      - prefect-data:/prefect
+    ports:
+      - "127.0.0.1:4200:4200"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:4200/api/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+    mem_limit: 768m
+  workflow:
+    <<: *app
+    command: ["python", "-m", "ruangsuhu.workflow"]
+    environment:
+      <<: *db-env
+      API_TOKEN: ${API_TOKEN:?Run setup first}
+      SOURCE_API: http://api:5000
+      PREFECT_API_URL: http://prefect:4200/api
+      PREFECT_API_AUTH_STRING: "admin:${PREFECT_PASSWORD:?Run setup first}"
+      DB_READER_PASSWORD: ${DB_READER_PASSWORD:?Run setup first}
+    depends_on:
+      postgres: {condition: service_healthy}
+      api: {condition: service_healthy}
+      prefect: {condition: service_healthy}
+    mem_limit: 2300m
+  stream:
+    <<: *app
+    command: ["python", "-m", "ruangsuhu.stream"]
+    environment:
+      <<: *db-env
+      KAFKA_BOOTSTRAP: kafka:9092
+      KAFKA_TOPIC: sensor-readings
+      CHECKPOINT_DIR: /checkpoints/ruangsuhu
+      STREAM_TRIGGER_SECONDS: 15
+    depends_on:
+      postgres: {condition: service_healthy}
+      kafka: {condition: service_healthy}
+    volumes:
+      - spark-checkpoints:/checkpoints
+    mem_limit: 2300m
+  simulator:
+    <<: *app
+    command: ["python", "-m", "ruangsuhu.simulator"]
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      KAFKA_TOPIC: sensor-readings
+      SIM_INTERVAL: 5
+    depends_on:
+      kafka: {condition: service_healthy}
+    mem_limit: 256m
+  grafana:
+    image: grafana/grafana:11.6.0
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Run setup first}
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      DB_READER_PASSWORD: ${DB_READER_PASSWORD:?Run setup first}
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+    depends_on:
+      postgres: {condition: service_healthy}
+    mem_limit: 512m
+volumes:
+  postgres-data:
+  kafka-data:
+  prefect-data:
+  spark-checkpoints:
+  grafana-data:

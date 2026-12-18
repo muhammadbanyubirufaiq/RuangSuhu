@@ -1,0 +1,6002 @@
+[
+  {
+    "event_id": "P-9df6fab1b676de56a0cf06fc",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T23:55:19.635000+01:00",
+    "temperature": 22.6593627929688
+  },
+  {
+    "event_id": "P-013fefa2d85d7d1fee32220f",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T23:55:19.635000+01:00",
+    "temperature": 24.2466735839844
+  },
+  {
+    "event_id": "P-c1f52aecf5e57451abf77969",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T23:55:19.635000+01:00",
+    "temperature": 22.6164627075195
+  },
+  {
+    "event_id": "P-e5a29c0356ac503533286d76",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T23:55:19.635000+01:00",
+    "temperature": 24.7829284667969
+  },
+  {
+    "event_id": "P-57153b4e58441902d0ce13bc",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T23:55:16.858000+01:00",
+    "temperature": 23.4101181030273
+  },
+  {
+    "event_id": "P-c612e9d0a25f697ed4dbbc51",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T23:55:16.858000+01:00",
+    "temperature": 22.7237091064453
+  },
+  {
+    "event_id": "P-134f9116da56bbd29ce3421d",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T23:55:16.858000+01:00",
+    "temperature": 22.5735626220703
+  },
+  {
+    "event_id": "P-3f011d7000c3f4cf98fdf4cb",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T23:55:16.858000+01:00",
+    "temperature": 23.4851913452148
+  },
+  {
+    "event_id": "P-40c9ec1aa8ca63e65c574abc",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T23:55:12.848000+01:00",
+    "temperature": 24.7829284667969
+  },
+  {
+    "event_id": "P-f7e75b554d161076d11bfb11",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T23:55:12.848000+01:00",
+    "temperature": 20.1818618774414
+  },
+  {
+    "event_id": "P-0508cb85d2335216dc68e4a8",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T23:55:12.848000+01:00",
+    "temperature": 25.072509765625
+  },
+  {
+    "event_id": "P-bcc11e8ed9e89cc3c5c20bbc",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T23:55:12.848000+01:00",
+    "temperature": 23.07763671875
+  },
+  {
+    "event_id": "P-dd9301bc382b1f0b5e27215a",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T23:55:12.848000+01:00",
+    "temperature": 24.5148010253906
+  },
+  {
+    "event_id": "P-12c713376974a2f82abcb75a",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T23:55:12.848000+01:00",
+    "temperature": 22.0909271240234
+  },
+  {
+    "event_id": "P-910409983852b268ab29dc48",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T23:55:12.848000+01:00",
+    "temperature": 21.7262802124023
+  },
+  {
+    "event_id": "P-0ce2d91dd262e673c85d9f57",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T23:55:08.838000+01:00",
+    "temperature": 24.2359466552734
+  },
+  {
+    "event_id": "P-cc921d85d348c43b4b4f89ed",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T23:55:07.615000+01:00",
+    "temperature": 25.7696380615234
+  },
+  {
+    "event_id": "P-32b2d8fec5cbed2437934070",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T23:55:04.815000+01:00",
+    "temperature": 26.3380661010742
+  },
+  {
+    "event_id": "P-984d13907bbd8a6b66d14dc3",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T23:55:04.815000+01:00",
+    "temperature": 24.1608734130859
+  },
+  {
+    "event_id": "P-0cc3ec5593a01d65586c533f",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T23:55:04.815000+01:00",
+    "temperature": 26.6705474853516
+  },
+  {
+    "event_id": "P-01981ba49d7d7d749eb9c0e4",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T23:55:04.815000+01:00",
+    "temperature": 24.4611740112305
+  },
+  {
+    "event_id": "P-2cd035a202e2496e84987157",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T23:55:04.815000+01:00",
+    "temperature": 23.9678192138672
+  },
+  {
+    "event_id": "P-b7f5df78b413ef97894ce536",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T23:55:04.815000+01:00",
+    "temperature": 24.8580017089844
+  },
+  {
+    "event_id": "P-c3231455386218e82d760817",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T23:55:04.815000+01:00",
+    "temperature": 25.2548370361328
+  },
+  {
+    "event_id": "P-ca0187daa568bd228c086ed9",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T23:55:04.815000+01:00",
+    "temperature": 25.9948654174805
+  },
+  {
+    "event_id": "P-5c623e8f4570b75368a82e63",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T23:55:04.815000+01:00",
+    "temperature": 22.7344360351562
+  },
+  {
+    "event_id": "P-6c2c6202d03d47958fcb5cae",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T23:55:04.815000+01:00",
+    "temperature": 22.4877548217773
+  },
+  {
+    "event_id": "P-0bac48d422fd3d55390138fa",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T23:55:04.815000+01:00",
+    "temperature": 22.3697814941406
+  },
+  {
+    "event_id": "P-ff4c58ae2e85e2babc4e9a43",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T23:55:03.612000+01:00",
+    "temperature": 25.1368560791016
+  },
+  {
+    "event_id": "P-86affc0c9ea9bb264fca1a8b",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T23:55:03.612000+01:00",
+    "temperature": 21.9085998535156
+  },
+  {
+    "event_id": "P-6b2830604df43887503bf8ee",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T23:55:03.612000+01:00",
+    "temperature": 26.1664657592773
+  },
+  {
+    "event_id": "P-75311fc2e68caa11ebf3571f",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T23:55:03.612000+01:00",
+    "temperature": 25.8447113037109
+  },
+  {
+    "event_id": "P-9317280ad185168d392815f9",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T23:55:03.612000+01:00",
+    "temperature": 26.3595199584961
+  },
+  {
+    "event_id": "P-5d7c8c12afa28bddd117f3d4",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T23:55:00.808000+01:00",
+    "temperature": 25.3728103637695
+  },
+  {
+    "event_id": "P-f4ac923dea0f0b721428da88",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T23:55:00.808000+01:00",
+    "temperature": 24.997428894043
+  },
+  {
+    "event_id": "P-82964df351f4a04f82288fe9",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T23:55:00.808000+01:00",
+    "temperature": 22.5842819213867
+  },
+  {
+    "event_id": "P-a93d41e1de5ad7d91750937d",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T23:55:00.808000+01:00",
+    "temperature": 25.6409378051758
+  },
+  {
+    "event_id": "P-fc3457ff48d32cc7a8eb8eda",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T23:55:00.808000+01:00",
+    "temperature": 25.8447113037109
+  },
+  {
+    "event_id": "P-7517b43f2b291f4fa50518f9",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T23:55:00.808000+01:00",
+    "temperature": 23.1956176757812
+  },
+  {
+    "event_id": "P-36413a7518954fced6220361",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T23:55:00.808000+01:00",
+    "temperature": 26.5954742431641
+  },
+  {
+    "event_id": "P-0d38791af3957b2605688747",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T23:55:00.808000+01:00",
+    "temperature": 23.7854919433594
+  },
+  {
+    "event_id": "P-d063f0af85930c65beeb2044",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T23:54:56.804000+01:00",
+    "temperature": 26.6061935424805
+  },
+  {
+    "event_id": "P-f2123657b79858f7f6981a42",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T23:52:27.369000+01:00",
+    "temperature": 22.0909271240234
+  },
+  {
+    "event_id": "P-643fb24ed14952a03a2854bc",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 24.4397277832031
+  },
+  {
+    "event_id": "P-411b1c33b2eb0ce4dd2aabdb",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 23.7854919433594
+  },
+  {
+    "event_id": "P-9d68dcecc500b8b3bf66a00f",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 24.8151016235352
+  },
+  {
+    "event_id": "P-8165353f047f838c71e9882b",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-70f75f1058de3fbbbf1cede1",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 23.2921371459961
+  },
+  {
+    "event_id": "P-dfadcb7ef0e7dde868eb951b",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-d709e7cb64dc29260bac92d1",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 23.3672180175781
+  },
+  {
+    "event_id": "P-ae774e34f1e5694375ab6c42",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 22.8416900634766
+  },
+  {
+    "event_id": "P-b3b154d9deb3239f96200bcd",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 22.7666091918945
+  },
+  {
+    "event_id": "P-225ea1ef0a8a24bfb9bbdf38",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 25.3620834350586
+  },
+  {
+    "event_id": "P-ec5c56a3dcf77dc82159d4fb",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 23.2170639038086
+  },
+  {
+    "event_id": "P-c3d7548a9c7bae3b37ba2ba9",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 22.1123809814453
+  },
+  {
+    "event_id": "P-14815b797ec624b120dc8ee5",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-85aec5c01f2f5b3386c95aaf",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T23:52:24.507000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-43d5fc23dfc72f7e34879e62",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T23:52:23.365000+01:00",
+    "temperature": 23.2599639892578
+  },
+  {
+    "event_id": "P-44980b8b653a6e32f476cf57",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T23:52:23.365000+01:00",
+    "temperature": 22.1767272949219
+  },
+  {
+    "event_id": "P-c0c0ccf06fe3dd802f9b07d8",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T23:52:23.365000+01:00",
+    "temperature": 24.7936553955078
+  },
+  {
+    "event_id": "P-90cb925be2570125df257cab",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T23:52:20.499000+01:00",
+    "temperature": 22.4877548217773
+  },
+  {
+    "event_id": "P-406129b8c17c2bc15a72e8bd",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T23:52:20.499000+01:00",
+    "temperature": 22.7880630493164
+  },
+  {
+    "event_id": "P-c2d090b12a0d06dfc5813f56",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T23:52:20.499000+01:00",
+    "temperature": 23.07763671875
+  },
+  {
+    "event_id": "P-23a6e298e3db800bffd2ed32",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T23:52:19.357000+01:00",
+    "temperature": 22.2518081665039
+  },
+  {
+    "event_id": "P-0d4902b8c5a2a92cc3f738fb",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T23:45:18.718000+01:00",
+    "temperature": 22.4555816650391
+  },
+  {
+    "event_id": "P-fde834224d59db77fd3f262b",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T23:45:18.718000+01:00",
+    "temperature": 24.7400283813477
+  },
+  {
+    "event_id": "P-d92a4d5700da481ed7cc8f4b",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T23:45:18.718000+01:00",
+    "temperature": 22.4341354370117
+  },
+  {
+    "event_id": "P-76d1709a4543a52ede135775",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T23:45:18.718000+01:00",
+    "temperature": 24.1930465698242
+  },
+  {
+    "event_id": "P-3cc189ad108529dcea847f6e",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T23:45:15.484000+01:00",
+    "temperature": 22.7129821777344
+  },
+  {
+    "event_id": "P-a989f39252d3567fbad5ad85",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T23:45:15.484000+01:00",
+    "temperature": 22.5735626220703
+  },
+  {
+    "event_id": "P-a34b2a05e483bfb006065279",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T23:45:15.484000+01:00",
+    "temperature": 23.5602645874023
+  },
+  {
+    "event_id": "P-ede9fb69f6a44d9901be6a38",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T23:45:15.484000+01:00",
+    "temperature": 23.4422912597656
+  },
+  {
+    "event_id": "P-c494ab64013483c8d84e03c9",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T23:45:15.484000+01:00",
+    "temperature": 24.7829284667969
+  },
+  {
+    "event_id": "P-7e4c5bd75fb23410d1b81c1c",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T23:45:15.484000+01:00",
+    "temperature": 20.2033157348633
+  },
+  {
+    "event_id": "P-36019f173a3ae2152b39bc7a",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T23:45:15.484000+01:00",
+    "temperature": 25.0510559082031
+  },
+  {
+    "event_id": "P-3b5fe30801b908fd8e340e9f",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T23:45:11.473000+01:00",
+    "temperature": 23.1098175048828
+  },
+  {
+    "event_id": "P-0e27083c2960b26755e69d29",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T23:45:11.473000+01:00",
+    "temperature": 24.5255279541016
+  },
+  {
+    "event_id": "P-44614c004ac92c366327cf16",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T23:45:11.473000+01:00",
+    "temperature": 22.1123809814453
+  },
+  {
+    "event_id": "P-565da041d592800643e76259",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T23:45:11.473000+01:00",
+    "temperature": 21.779899597168
+  },
+  {
+    "event_id": "P-e70d31eb9c920420e73514cc",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T23:45:07.467000+01:00",
+    "temperature": 24.0536193847656
+  },
+  {
+    "event_id": "P-c08ff811a2a2052d3e1ac4c8",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T23:45:07.467000+01:00",
+    "temperature": 26.3595199584961
+  },
+  {
+    "event_id": "P-dbbdf94baf30d5efee8e45b9",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T23:45:07.467000+01:00",
+    "temperature": 24.1930465698242
+  },
+  {
+    "event_id": "P-254d78b3c00abe3368cc7bf0",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T23:45:06.697000+01:00",
+    "temperature": 25.7803649902344
+  },
+  {
+    "event_id": "P-0f8105b364fc88539b47c098",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 26.7027206420898
+  },
+  {
+    "event_id": "P-66a856cb3f8f2bbf0bf09cb1",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 24.4611740112305
+  },
+  {
+    "event_id": "P-7bd866d896ebedcbff8148c3",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 23.9785461425781
+  },
+  {
+    "event_id": "P-a33c434f1ff1aed5513e9cf1",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 24.8901824951172
+  },
+  {
+    "event_id": "P-b980a0b7d1d293916bce1e75",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 25.2548370361328
+  },
+  {
+    "event_id": "P-2b60f8d162ec998e8cf3b592",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 26.0484924316406
+  },
+  {
+    "event_id": "P-5c5fe5deb233c3a49168274d",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 22.5092086791992
+  },
+  {
+    "event_id": "P-71fd08bec2fe96f3284ee377",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 22.4341354370117
+  },
+  {
+    "event_id": "P-4259aea5f5447c4a304e87e1",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 22.7344360351562
+  },
+  {
+    "event_id": "P-a4d12af882467d697a3db6c6",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 25.3942565917969
+  },
+  {
+    "event_id": "P-58c3f54b87eacc42d0155e0c",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 25.0188827514648
+  },
+  {
+    "event_id": "P-5cfa99301580f59fd6fc2e51",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 22.4341354370117
+  },
+  {
+    "event_id": "P-43c3682d7cc86dbd6638ad38",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T23:45:03.460000+01:00",
+    "temperature": 25.683837890625
+  },
+  {
+    "event_id": "P-4aff5e9f214dfb3b2bfb2423",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T23:45:02.693000+01:00",
+    "temperature": 25.1475830078125
+  },
+  {
+    "event_id": "P-03fbbaf5e0f71607e7baa620",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T23:45:02.693000+01:00",
+    "temperature": 21.6082992553711
+  },
+  {
+    "event_id": "P-59449f2f14659d6c34ec788c",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T23:45:02.693000+01:00",
+    "temperature": 26.1342926025391
+  },
+  {
+    "event_id": "P-35203fc08d8c0147fa693af7",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T23:45:02.693000+01:00",
+    "temperature": 26.3595199584961
+  },
+  {
+    "event_id": "P-4661103587ec8503377fbf82",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T23:45:02.693000+01:00",
+    "temperature": 25.8661651611328
+  },
+  {
+    "event_id": "P-88ba4af9d5843c54dc177b4b",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T23:44:59.441000+01:00",
+    "temperature": 25.8661651611328
+  },
+  {
+    "event_id": "P-ce111aea26a396165b6c285e",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T23:44:59.441000+01:00",
+    "temperature": 26.6490936279297
+  },
+  {
+    "event_id": "P-3cdb9fece91f443d616f67da",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T23:44:59.441000+01:00",
+    "temperature": 23.1312637329102
+  },
+  {
+    "event_id": "P-59745f5032a4583b9d37ae3a",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T23:44:59.441000+01:00",
+    "temperature": 23.7962188720703
+  },
+  {
+    "event_id": "P-15e97afc6c70348387f381fd",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T23:44:59.441000+01:00",
+    "temperature": 26.5525741577148
+  },
+  {
+    "event_id": "P-0fb1cc466df9148bcfff219b",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T23:42:27.151000+01:00",
+    "temperature": 24.4611740112305
+  },
+  {
+    "event_id": "P-7cdc1acb35b7be7eb340dcc1",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T23:42:27.151000+01:00",
+    "temperature": 23.7962188720703
+  },
+  {
+    "event_id": "P-893b65a89231f405bef3f34b",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T23:42:27.151000+01:00",
+    "temperature": 24.8151016235352
+  },
+  {
+    "event_id": "P-6cd152fad1c6d7b530a6c92d",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T23:42:26.409000+01:00",
+    "temperature": 22.0587539672852
+  },
+  {
+    "event_id": "P-a8ce825df73085f67fc9267c",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T23:42:26.409000+01:00",
+    "temperature": 23.2599639892578
+  },
+  {
+    "event_id": "P-1be72ba5daee3ef7711e2872",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T23:42:23.142000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-ec5cf94487e5ecfbfea70b02",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T23:42:23.142000+01:00",
+    "temperature": 23.313591003418
+  },
+  {
+    "event_id": "P-00686cc09ea49b78502f4b29",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T23:42:23.142000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-12a30176d7751ab2aa2b20e1",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T23:42:23.142000+01:00",
+    "temperature": 23.4101181030273
+  },
+  {
+    "event_id": "P-606ba5ca8e16184853054bd0",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T23:42:23.142000+01:00",
+    "temperature": 22.852409362793
+  },
+  {
+    "event_id": "P-cd952a173bcc0051ee2b9e27",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T23:42:23.142000+01:00",
+    "temperature": 22.7344360351562
+  },
+  {
+    "event_id": "P-c91806e49cea56d33bdd41ca",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T23:42:23.142000+01:00",
+    "temperature": 25.3728103637695
+  },
+  {
+    "event_id": "P-0064830382d74cea518d8d74",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T23:42:23.142000+01:00",
+    "temperature": 23.2599639892578
+  },
+  {
+    "event_id": "P-3c05a83c31cb54b0ec15e730",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T23:42:23.142000+01:00",
+    "temperature": 22.1660079956055
+  },
+  {
+    "event_id": "P-8a211086ee42e87a4a68698d",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T23:42:23.142000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-12bccba9fae189b1163f8a8e",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T23:42:23.142000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-3ac7735c29d333cfd73b437b",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T23:42:22.401000+01:00",
+    "temperature": 22.2089080810547
+  },
+  {
+    "event_id": "P-a6d5217e9e78254bf72b5e6c",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T23:42:22.401000+01:00",
+    "temperature": 24.8151016235352
+  },
+  {
+    "event_id": "P-60066ad9573a3389e1914b46",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T23:42:22.401000+01:00",
+    "temperature": 22.230354309082
+  },
+  {
+    "event_id": "P-c059f9adfcffe974f26ce0b5",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T23:42:19.137000+01:00",
+    "temperature": 22.4126815795898
+  },
+  {
+    "event_id": "P-89be20ed1673e5bb09c77c94",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T23:42:19.137000+01:00",
+    "temperature": 22.7666091918945
+  },
+  {
+    "event_id": "P-87f1664715491eba62074bb0",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T23:42:19.137000+01:00",
+    "temperature": 23.0669174194336
+  },
+  {
+    "event_id": "P-e8aed274a20e96467b9d0c13",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T23:35:18.092000+01:00",
+    "temperature": 23.4530181884766
+  },
+  {
+    "event_id": "P-1a41f5802ace26b3fe4ca0eb",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T23:35:18.092000+01:00",
+    "temperature": 22.7451629638672
+  },
+  {
+    "event_id": "P-78d8363186cef6a2a15dd63a",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T23:35:18.092000+01:00",
+    "temperature": 22.5735626220703
+  },
+  {
+    "event_id": "P-bf9a659460cf0d74b6268d33",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T23:35:18.092000+01:00",
+    "temperature": 23.6031723022461
+  },
+  {
+    "event_id": "P-533e6ceee4ef2d74ce89e1ca",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T23:35:17.539000+01:00",
+    "temperature": 24.7507553100586
+  },
+  {
+    "event_id": "P-4b636c8813d50ab10a0a5448",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T23:35:17.539000+01:00",
+    "temperature": 22.4555816650391
+  },
+  {
+    "event_id": "P-8ebc109f4a170cec2f4824b1",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T23:35:17.539000+01:00",
+    "temperature": 24.2037734985352
+  },
+  {
+    "event_id": "P-8cd2b3df72c3ff83f2a0763f",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T23:35:17.539000+01:00",
+    "temperature": 22.3912353515625
+  },
+  {
+    "event_id": "P-d1c46dcb3cc069668bdc3b01",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T23:35:14.086000+01:00",
+    "temperature": 25.0832290649414
+  },
+  {
+    "event_id": "P-4ca3a50fc84f12c69b0b1778",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T23:35:14.086000+01:00",
+    "temperature": 24.7936553955078
+  },
+  {
+    "event_id": "P-59d1682d054d1fd396a36db4",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T23:35:14.086000+01:00",
+    "temperature": 20.1925888061523
+  },
+  {
+    "event_id": "P-f95f198320a1c67294fe278e",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T23:35:14.086000+01:00",
+    "temperature": 23.1098175048828
+  },
+  {
+    "event_id": "P-b6174abb06b040aa93129b00",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T23:35:10.076000+01:00",
+    "temperature": 24.5362548828125
+  },
+  {
+    "event_id": "P-f50f3161cfa5999819ed99ea",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T23:35:10.076000+01:00",
+    "temperature": 22.1231079101562
+  },
+  {
+    "event_id": "P-cffe92874d696f05355a62a1",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T23:35:10.076000+01:00",
+    "temperature": 21.7906265258789
+  },
+  {
+    "event_id": "P-7a580a79341744a2bd7188f8",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T23:35:06.062000+01:00",
+    "temperature": 24.2145004272461
+  },
+  {
+    "event_id": "P-6e512ff4b323159176511891",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T23:35:06.062000+01:00",
+    "temperature": 26.370246887207
+  },
+  {
+    "event_id": "P-71155f9dfa7d8a2baf9645b0",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T23:35:06.062000+01:00",
+    "temperature": 24.2359466552734
+  },
+  {
+    "event_id": "P-f53afe00b10da222285ddad4",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T23:35:06.062000+01:00",
+    "temperature": 26.7777938842773
+  },
+  {
+    "event_id": "P-791f6e6eaa3204debca143ff",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T23:35:06.062000+01:00",
+    "temperature": 24.4826278686523
+  },
+  {
+    "event_id": "P-25fe6ddb89251cd4aabb7a56",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T23:35:06.062000+01:00",
+    "temperature": 23.9892730712891
+  },
+  {
+    "event_id": "P-c5aeb8891b0911cdf6129666",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T23:35:06.062000+01:00",
+    "temperature": 24.9438095092773
+  },
+  {
+    "event_id": "P-e0e30ceb221c1a0ea4bfd2ec",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T23:35:06.062000+01:00",
+    "temperature": 25.3191833496094
+  },
+  {
+    "event_id": "P-2adcd40234ed1045c13a5f7f",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T23:35:06.062000+01:00",
+    "temperature": 26.069938659668
+  },
+  {
+    "event_id": "P-515733c30b2b81c9a028f575",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T23:35:05.525000+01:00",
+    "temperature": 25.7910919189453
+  },
+  {
+    "event_id": "P-69ff96bff1a86cb9718126c0",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T23:35:05.525000+01:00",
+    "temperature": 25.1797561645508
+  },
+  {
+    "event_id": "P-7f1352f400d77a4be9fd0530",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T23:35:05.525000+01:00",
+    "temperature": 21.6726531982422
+  },
+  {
+    "event_id": "P-0c75c93019f14a51ddfb59e1",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T23:35:05.525000+01:00",
+    "temperature": 26.0592193603516
+  },
+  {
+    "event_id": "P-c75d55228e1c68e10f345212",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T23:35:05.525000+01:00",
+    "temperature": 25.8876113891602
+  },
+  {
+    "event_id": "P-e79aa0ce013af391d2826b70",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T23:35:05.525000+01:00",
+    "temperature": 26.3809661865234
+  },
+  {
+    "event_id": "P-18c39eeb4eedf5895a162087",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T23:35:02.048000+01:00",
+    "temperature": 22.7558822631836
+  },
+  {
+    "event_id": "P-f6aabefd451876191200fd73",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T23:35:02.048000+01:00",
+    "temperature": 22.5199356079102
+  },
+  {
+    "event_id": "P-3b94168b110c1a306d64cf5d",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T23:35:02.048000+01:00",
+    "temperature": 22.4555816650391
+  },
+  {
+    "event_id": "P-7915d85aab3145ce1ae2a69f",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T23:35:02.048000+01:00",
+    "temperature": 25.4371566772461
+  },
+  {
+    "event_id": "P-f4b63b8eb21c9493f57f92b1",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T23:35:02.048000+01:00",
+    "temperature": 25.0617828369141
+  },
+  {
+    "event_id": "P-7f3c1181df7d2a9bf4322b7b",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T23:35:02.048000+01:00",
+    "temperature": 22.4448547363281
+  },
+  {
+    "event_id": "P-f7bf769213b5d9923cdc4ecb",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T23:35:02.048000+01:00",
+    "temperature": 25.7267379760742
+  },
+  {
+    "event_id": "P-f5a5529270e0033295bfff9e",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T23:35:02.048000+01:00",
+    "temperature": 25.909065246582
+  },
+  {
+    "event_id": "P-c5a9577ea0dac9f46e5245dd",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T23:35:02.048000+01:00",
+    "temperature": 26.6598205566406
+  },
+  {
+    "event_id": "P-edac2935b082200aeac58c5f",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T23:35:02.048000+01:00",
+    "temperature": 23.7962188720703
+  },
+  {
+    "event_id": "P-eace766bfb998f4198f66b5b",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T23:35:02.048000+01:00",
+    "temperature": 23.152717590332
+  },
+  {
+    "event_id": "P-927d8fe779a98e0ae324a5e6",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T23:34:58.039000+01:00",
+    "temperature": 26.4560470581055
+  },
+  {
+    "event_id": "P-f92b84be3c18e4cbf1e82761",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T23:32:25.748000+01:00",
+    "temperature": 24.5040740966797
+  },
+  {
+    "event_id": "P-175b8b0b4f1431425947e2c5",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T23:32:25.748000+01:00",
+    "temperature": 23.9892730712891
+  },
+  {
+    "event_id": "P-ab63460f02d575c8b52cf9a1",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T23:32:25.748000+01:00",
+    "temperature": 24.8151016235352
+  },
+  {
+    "event_id": "P-c2918aa1160b249db1cbceb4",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T23:32:25.748000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-a50ad6787ccf26b6b5559e3a",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T23:32:25.748000+01:00",
+    "temperature": 23.302864074707
+  },
+  {
+    "event_id": "P-924fd4b4ba78c8e221443a0b",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T23:32:25.748000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-c2d982d68585f4776b2453e1",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T23:32:25.748000+01:00",
+    "temperature": 23.3993911743164
+  },
+  {
+    "event_id": "P-bd97ed2c8abbd156d082f9cb",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T23:32:25.748000+01:00",
+    "temperature": 22.8631362915039
+  },
+  {
+    "event_id": "P-883f5f470ab5f6161370cd3e",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T23:32:25.748000+01:00",
+    "temperature": 22.7451629638672
+  },
+  {
+    "event_id": "P-31ad4ddf83addbdd61150125",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T23:32:25.748000+01:00",
+    "temperature": 25.4049835205078
+  },
+  {
+    "event_id": "P-c05295237cca7f80366a09bf",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T23:32:25.748000+01:00",
+    "temperature": 23.2599639892578
+  },
+  {
+    "event_id": "P-bdcb3f95bbe69ae2bb71b4b1",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T23:32:25.247000+01:00",
+    "temperature": 22.3912353515625
+  },
+  {
+    "event_id": "P-7593a091486b902d19d9a82a",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T23:32:25.247000+01:00",
+    "temperature": 23.4422912597656
+  },
+  {
+    "event_id": "P-72f57ff89dfbbf2ba1d05548",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T23:32:21.743000+01:00",
+    "temperature": 22.2089080810547
+  },
+  {
+    "event_id": "P-2a5d9dd12101e49f99302a5f",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T23:32:21.743000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-3d28fde3c0f91a5dcb9af7bd",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T23:32:21.743000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-a3a525820d75e20c4786d620",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T23:32:21.743000+01:00",
+    "temperature": 22.4126815795898
+  },
+  {
+    "event_id": "P-7b06f4039f1330ab11ea18cf",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T23:32:21.743000+01:00",
+    "temperature": 22.7773361206055
+  },
+  {
+    "event_id": "P-1996fd7a3c10369ce408c2ed",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T23:32:21.743000+01:00",
+    "temperature": 23.0990905761719
+  },
+  {
+    "event_id": "P-44a9f783ed97a1961f22ae6b",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T23:32:21.244000+01:00",
+    "temperature": 22.3054351806641
+  },
+  {
+    "event_id": "P-fee909646b4e66e6c2e3fc3f",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T23:32:21.244000+01:00",
+    "temperature": 24.836555480957
+  },
+  {
+    "event_id": "P-8ecf36e3694d397f9a380242",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T23:32:21.244000+01:00",
+    "temperature": 22.241081237793
+  },
+  {
+    "event_id": "P-ae3e064e42ea24fe51b21f9b",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T23:25:20.558000+01:00",
+    "temperature": 24.7829284667969
+  },
+  {
+    "event_id": "P-fd196d0908e2e8149cefe555",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T23:25:20.558000+01:00",
+    "temperature": 22.4770355224609
+  },
+  {
+    "event_id": "P-c7a86f91c07a60f3a33789e1",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T23:25:20.558000+01:00",
+    "temperature": 24.2574005126953
+  },
+  {
+    "event_id": "P-0e8deb40c2aedd693fe3659e",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T23:25:20.558000+01:00",
+    "temperature": 22.3697814941406
+  },
+  {
+    "event_id": "P-46bd1c8bee4f95321a700257",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T23:25:16.866000+01:00",
+    "temperature": 23.4422912597656
+  },
+  {
+    "event_id": "P-f829ec1c6cba1e92a17000b4",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T23:25:16.866000+01:00",
+    "temperature": 22.7558822631836
+  },
+  {
+    "event_id": "P-ba2728519d949b77f9ddfa60",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T23:25:16.866000+01:00",
+    "temperature": 22.5950088500977
+  },
+  {
+    "event_id": "P-3cf52a9d733ecba5f335d688",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T23:25:16.866000+01:00",
+    "temperature": 23.6138916015625
+  },
+  {
+    "event_id": "P-b241ab4934a77627163ed09a",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T23:25:12.857000+01:00",
+    "temperature": 24.8043823242188
+  },
+  {
+    "event_id": "P-705ee3999a8ea1fdee902f2b",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T23:25:12.857000+01:00",
+    "temperature": 20.2569351196289
+  },
+  {
+    "event_id": "P-bcd6ca987e6d7e27ef37f598",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T23:25:12.857000+01:00",
+    "temperature": 25.0939559936523
+  },
+  {
+    "event_id": "P-f0e21cf69c69d76afbefd116",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T23:25:12.857000+01:00",
+    "temperature": 23.1312637329102
+  },
+  {
+    "event_id": "P-44b48074ca4243c1ca931e3b",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T23:25:12.857000+01:00",
+    "temperature": 24.5791549682617
+  },
+  {
+    "event_id": "P-b5af386c578a85248e9c2eb0",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T23:25:12.857000+01:00",
+    "temperature": 22.1231079101562
+  },
+  {
+    "event_id": "P-0fdf72e5ade32f24844c26f6",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T23:25:12.857000+01:00",
+    "temperature": 21.7906265258789
+  },
+  {
+    "event_id": "P-a72565c917dfae434649bfff",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T23:25:08.843000+01:00",
+    "temperature": 24.2359466552734
+  },
+  {
+    "event_id": "P-d82041549861e6299cb18624",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T23:25:08.535000+01:00",
+    "temperature": 25.8018112182617
+  },
+  {
+    "event_id": "P-ac91f1c92713b363ee158399",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T23:25:04.832000+01:00",
+    "temperature": 26.4024200439453
+  },
+  {
+    "event_id": "P-c9c05f83e98039be56ef01d3",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T23:25:04.832000+01:00",
+    "temperature": 24.2895736694336
+  },
+  {
+    "event_id": "P-a7ff9a428dbd54b56735f70c",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T23:25:04.832000+01:00",
+    "temperature": 26.8528747558594
+  },
+  {
+    "event_id": "P-64e2944eeb3e1bdfced6df72",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T23:25:04.832000+01:00",
+    "temperature": 24.4933547973633
+  },
+  {
+    "event_id": "P-b9844be90fa87144f7bdb885",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T23:25:04.832000+01:00",
+    "temperature": 23.9678192138672
+  },
+  {
+    "event_id": "P-f8c5afa5a030dc23f59abe1a",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T23:25:04.832000+01:00",
+    "temperature": 24.9867095947266
+  },
+  {
+    "event_id": "P-7444a55112d898589b56964f",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T23:25:04.832000+01:00",
+    "temperature": 25.3084564208984
+  },
+  {
+    "event_id": "P-810ac2794a9b14640861097d",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T23:25:04.832000+01:00",
+    "temperature": 26.0913925170898
+  },
+  {
+    "event_id": "P-44db1497959491abaaba8e83",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T23:25:04.832000+01:00",
+    "temperature": 22.7558822631836
+  },
+  {
+    "event_id": "P-457fce7715c1cce8c4308804",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T23:25:04.832000+01:00",
+    "temperature": 22.5306625366211
+  },
+  {
+    "event_id": "P-f5ebfe80b313929543996d52",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T23:25:04.832000+01:00",
+    "temperature": 22.4555816650391
+  },
+  {
+    "event_id": "P-be9b005ab61d37de8a782c78",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T23:25:04.519000+01:00",
+    "temperature": 25.2012100219727
+  },
+  {
+    "event_id": "P-5218e22fe0e2d374427d9ce5",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T23:25:04.519000+01:00",
+    "temperature": 21.7155532836914
+  },
+  {
+    "event_id": "P-bf286fbe8c3ea0ac92a6e8e9",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T23:25:04.519000+01:00",
+    "temperature": 25.9626922607422
+  },
+  {
+    "event_id": "P-61cf4e17c32d1c80f55b37e5",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T23:25:04.519000+01:00",
+    "temperature": 26.4453201293945
+  },
+  {
+    "event_id": "P-d60028b036fe2996adbd6e95",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T23:25:04.519000+01:00",
+    "temperature": 25.9305114746094
+  },
+  {
+    "event_id": "P-1fe237cabc36c1228a6b3350",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T23:25:00.827000+01:00",
+    "temperature": 25.5122375488281
+  },
+  {
+    "event_id": "P-89122e6eaaf93616620819b5",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T23:25:00.827000+01:00",
+    "temperature": 25.0617828369141
+  },
+  {
+    "event_id": "P-5b9bba75394bee0a1451f00a",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T23:25:00.827000+01:00",
+    "temperature": 22.5199356079102
+  },
+  {
+    "event_id": "P-f1c5746d6d382f886bcb6270",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T23:25:00.827000+01:00",
+    "temperature": 25.7267379760742
+  },
+  {
+    "event_id": "P-2552c2b0df1caabeb65f243d",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T23:25:00.827000+01:00",
+    "temperature": 25.9412384033203
+  },
+  {
+    "event_id": "P-4b90aa05838dbabb27100b3c",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T23:25:00.827000+01:00",
+    "temperature": 26.6598205566406
+  },
+  {
+    "event_id": "P-ce24537e11eed639fdda31a1",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T23:25:00.827000+01:00",
+    "temperature": 23.1848907470703
+  },
+  {
+    "event_id": "P-2011d2537273836eade7da93",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T23:25:00.827000+01:00",
+    "temperature": 23.7962188720703
+  },
+  {
+    "event_id": "P-0bdac5d0b86d1696b880146c",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T23:24:56.811000+01:00",
+    "temperature": 26.4345932006836
+  },
+  {
+    "event_id": "P-ba0cac849e00f0fb44951f5b",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T23:22:28.268000+01:00",
+    "temperature": 22.6486358642578
+  },
+  {
+    "event_id": "P-b9165f98c1de7e72b00480b6",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 24.5148010253906
+  },
+  {
+    "event_id": "P-c8e2d7a94b8064798804be57",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 24.0858001708984
+  },
+  {
+    "event_id": "P-3690290e69b60ffb3a482f9a",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 24.8151016235352
+  },
+  {
+    "event_id": "P-4fc81d5c7e40158ba57e5560",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-5e995afcb76c1ea7b49214be",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 23.313591003418
+  },
+  {
+    "event_id": "P-4811bfa2c626368f1d01ab04",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-12e6286a307f13e1a1e487f5",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 23.3993911743164
+  },
+  {
+    "event_id": "P-0665a1610166d97fa967361e",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 22.8738632202148
+  },
+  {
+    "event_id": "P-bed8df9739ace56be882dfbe",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 22.7558822631836
+  },
+  {
+    "event_id": "P-6a113f573571ac10696b0f50",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 25.4157104492188
+  },
+  {
+    "event_id": "P-7010a9858d1caed68bfcb776",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 23.2492370605469
+  },
+  {
+    "event_id": "P-902de54a75ab37124a6c09a7",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 22.2732543945312
+  },
+  {
+    "event_id": "P-3cf0614433262faa0021ad6b",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-36701c8b4a5feb8ab376d874",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T23:22:24.491000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-56a9e2ee40a44863aef76daa",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T23:22:24.263000+01:00",
+    "temperature": 23.5495452880859
+  },
+  {
+    "event_id": "P-0549340f7ac82780fff9f059",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T23:22:24.263000+01:00",
+    "temperature": 22.3697814941406
+  },
+  {
+    "event_id": "P-832cfb99c04d4df02499b02d",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T23:22:24.263000+01:00",
+    "temperature": 24.836555480957
+  },
+  {
+    "event_id": "P-0c933885ab929a4bf27a7158",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T23:22:20.481000+01:00",
+    "temperature": 22.4341354370117
+  },
+  {
+    "event_id": "P-365bef8aee083304f905a645",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T23:22:20.481000+01:00",
+    "temperature": 22.8416900634766
+  },
+  {
+    "event_id": "P-94290a71414bd4834256d912",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T23:22:20.481000+01:00",
+    "temperature": 23.1741638183594
+  },
+  {
+    "event_id": "P-184374a2a1d2ee4cc70adab3",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T23:22:20.252000+01:00",
+    "temperature": 22.2732543945312
+  },
+  {
+    "event_id": "P-7dbeaac1eb940cf948a4a040",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T23:15:19.410000+01:00",
+    "temperature": 24.8043823242188
+  },
+  {
+    "event_id": "P-749b75e849dd539632111bbb",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T23:15:19.410000+01:00",
+    "temperature": 22.3697814941406
+  },
+  {
+    "event_id": "P-33e343e2be9c37cdf146e8c8",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T23:15:19.410000+01:00",
+    "temperature": 24.225227355957
+  },
+  {
+    "event_id": "P-bce8b0bdc6f38f652f04bf53",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T23:15:19.410000+01:00",
+    "temperature": 22.3376083374023
+  },
+  {
+    "event_id": "P-a621a320f27e663ce2998061",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T23:15:15.631000+01:00",
+    "temperature": 23.4422912597656
+  },
+  {
+    "event_id": "P-8920a643714ef27089592b76",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T23:15:15.631000+01:00",
+    "temperature": 22.7451629638672
+  },
+  {
+    "event_id": "P-51b09826c11d1737fe9e7f4e",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T23:15:15.631000+01:00",
+    "temperature": 22.5735626220703
+  },
+  {
+    "event_id": "P-c58769df800add3c4ac543b5",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T23:15:15.631000+01:00",
+    "temperature": 23.6031723022461
+  },
+  {
+    "event_id": "P-9ae6a0add3e95ba305fbfd75",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T23:15:15.631000+01:00",
+    "temperature": 24.9009017944336
+  },
+  {
+    "event_id": "P-a81147784a1f467118e5e728",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T23:15:15.631000+01:00",
+    "temperature": 20.1818618774414
+  },
+  {
+    "event_id": "P-6c7b764bd91b13602c536f32",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T23:15:15.631000+01:00",
+    "temperature": 25.1154098510742
+  },
+  {
+    "event_id": "P-41abb03bdf8f0e130bca00b0",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T23:15:11.616000+01:00",
+    "temperature": 23.1419906616211
+  },
+  {
+    "event_id": "P-4c934702599bab95ceafa1d4",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T23:15:11.616000+01:00",
+    "temperature": 24.5791549682617
+  },
+  {
+    "event_id": "P-1ef138a0339cf7b2427d9e97",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T23:15:11.616000+01:00",
+    "temperature": 22.1767272949219
+  },
+  {
+    "event_id": "P-4719e4a742cd671b0adf0c4b",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T23:15:11.616000+01:00",
+    "temperature": 21.8335266113281
+  },
+  {
+    "event_id": "P-823666908e0a51dc9243c461",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T23:15:07.612000+01:00",
+    "temperature": 23.9570999145508
+  },
+  {
+    "event_id": "P-8c9f66e6a1a121fe4fe415ca",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T23:15:07.612000+01:00",
+    "temperature": 26.4024200439453
+  },
+  {
+    "event_id": "P-60b02ef17a6edb80fc324012",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T23:15:07.392000+01:00",
+    "temperature": 25.8339920043945
+  },
+  {
+    "event_id": "P-f3d2f255dba82bb4a0e18aa3",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 24.3217468261719
+  },
+  {
+    "event_id": "P-bae206b8b49647bd097e99ff",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 26.8850479125977
+  },
+  {
+    "event_id": "P-de701e0d0ead49226ffa3bee",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 24.5040740966797
+  },
+  {
+    "event_id": "P-353050dd36bdb533e320bbc3",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 23.9785461425781
+  },
+  {
+    "event_id": "P-4b55440e0ac5ac4bad2efea9",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 24.997428894043
+  },
+  {
+    "event_id": "P-2f18a5b4863e6d8630639b0d",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 25.3728103637695
+  },
+  {
+    "event_id": "P-032a32f03f05098e85b696a6",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 26.1342926025391
+  },
+  {
+    "event_id": "P-5e3ba644c7605be3bd6c10a8",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 22.7666091918945
+  },
+  {
+    "event_id": "P-31d9e424dc837790ebf490fb",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 22.5306625366211
+  },
+  {
+    "event_id": "P-f8b8c8912c38fe40f560732d",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 22.4984817504883
+  },
+  {
+    "event_id": "P-63a86bdd431aa0b6fa5fbd60",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 25.5229644775391
+  },
+  {
+    "event_id": "P-f6a2d5a36945202a330565bb",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 25.0617828369141
+  },
+  {
+    "event_id": "P-554e30baf661f9f9cfa39631",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 22.3805084228516
+  },
+  {
+    "event_id": "P-60b3152c5746783d29d1967a",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T23:15:03.600000+01:00",
+    "temperature": 25.7267379760742
+  },
+  {
+    "event_id": "P-5b5fe54665b9a4bffdd79061",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T23:15:03.388000+01:00",
+    "temperature": 25.22265625
+  },
+  {
+    "event_id": "P-2ba708ea7a2765ab4fedf473",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T23:15:03.388000+01:00",
+    "temperature": 21.6082992553711
+  },
+  {
+    "event_id": "P-643bc5ca7ffcb6ea862fefab",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T23:15:03.388000+01:00",
+    "temperature": 26.2737197875977
+  },
+  {
+    "event_id": "P-773c5071c74ce24b79e005cd",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T23:15:03.388000+01:00",
+    "temperature": 25.9305114746094
+  },
+  {
+    "event_id": "P-3ae52b3341d8907018c2fbf1",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T23:15:03.388000+01:00",
+    "temperature": 26.4882202148438
+  },
+  {
+    "event_id": "P-c56381579a02ca9357aaa61c",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T23:14:59.594000+01:00",
+    "temperature": 25.9519653320312
+  },
+  {
+    "event_id": "P-c866f7c8a1864cc5db5a0378",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T23:14:59.594000+01:00",
+    "temperature": 26.7027206420898
+  },
+  {
+    "event_id": "P-082b315d4d79cdbe466ce8e4",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T23:14:59.594000+01:00",
+    "temperature": 23.8176727294922
+  },
+  {
+    "event_id": "P-32f89c566058e41bc949c508",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T23:14:59.594000+01:00",
+    "temperature": 23.1634368896484
+  },
+  {
+    "event_id": "P-7badf0090be82511f1eb638e",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T23:14:59.594000+01:00",
+    "temperature": 26.4238662719727
+  },
+  {
+    "event_id": "P-67350c409829172c40bf165d",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T23:12:27.341000+01:00",
+    "temperature": 24.4611740112305
+  },
+  {
+    "event_id": "P-94a9923e465a34ba959e3723",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T23:12:27.341000+01:00",
+    "temperature": 24.1823272705078
+  },
+  {
+    "event_id": "P-50475b6184113499dcd8a297",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T23:12:27.341000+01:00",
+    "temperature": 24.8151016235352
+  },
+  {
+    "event_id": "P-4c0a808d57093b2d0da8f390",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T23:12:27.097000+01:00",
+    "temperature": 22.6808090209961
+  },
+  {
+    "event_id": "P-8c372e50834e191b1f053909",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T23:12:23.336000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-2700349fdc47b250d9bd55f7",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T23:12:23.336000+01:00",
+    "temperature": 23.3350448608398
+  },
+  {
+    "event_id": "P-3679d67dc8ffddeff7892daf",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T23:12:23.336000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-9c3f84286673462c34a93d01",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T23:12:23.336000+01:00",
+    "temperature": 23.4208450317383
+  },
+  {
+    "event_id": "P-0ad33cdfb08fa3a1d0934486",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T23:12:23.336000+01:00",
+    "temperature": 22.8953094482422
+  },
+  {
+    "event_id": "P-4c0fdd7ec7e0eb961183972b",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T23:12:23.336000+01:00",
+    "temperature": 22.7451629638672
+  },
+  {
+    "event_id": "P-7b0486b08b9a1659e98aec3b",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T23:12:23.336000+01:00",
+    "temperature": 25.447883605957
+  },
+  {
+    "event_id": "P-61260fd8b384dfe534445aa8",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T23:12:23.336000+01:00",
+    "temperature": 23.2921371459961
+  },
+  {
+    "event_id": "P-d7f0c79102815fa13ad38d95",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T23:12:23.336000+01:00",
+    "temperature": 22.3054351806641
+  },
+  {
+    "event_id": "P-8250d387fafe7361e3c1c15b",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T23:12:23.336000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-03ddcc3149c1ec4cccfcd4df",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T23:12:23.336000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-5a242c90198f39461ad7f53a",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T23:12:23.090000+01:00",
+    "temperature": 23.6567916870117
+  },
+  {
+    "event_id": "P-569507f1d7a39d1129a6fe13",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T23:12:23.090000+01:00",
+    "temperature": 22.3805084228516
+  },
+  {
+    "event_id": "P-0b323a5fd133c749e42a288c",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T23:12:23.090000+01:00",
+    "temperature": 24.7936553955078
+  },
+  {
+    "event_id": "P-f19fc1cf7b67860a8354719e",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T23:12:23.090000+01:00",
+    "temperature": 22.2839813232422
+  },
+  {
+    "event_id": "P-641e71bdfde824d86c571c04",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T23:12:19.330000+01:00",
+    "temperature": 22.3912353515625
+  },
+  {
+    "event_id": "P-85203d90a89a3cd393591c5b",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T23:12:19.330000+01:00",
+    "temperature": 22.8416900634766
+  },
+  {
+    "event_id": "P-a26d24e25598f20a0cbb6ade",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T23:12:19.330000+01:00",
+    "temperature": 23.2170639038086
+  },
+  {
+    "event_id": "P-002238122c8671524225f464",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T23:05:18.300000+01:00",
+    "temperature": 24.9330825805664
+  },
+  {
+    "event_id": "P-a7ab1e59393353c958d38bd3",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T23:05:18.300000+01:00",
+    "temperature": 22.3590545654297
+  },
+  {
+    "event_id": "P-6c334e43732badcb83bd1dc7",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T23:05:18.300000+01:00",
+    "temperature": 24.2788467407227
+  },
+  {
+    "event_id": "P-d73cc55f95d9ca562fe95c10",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T23:05:18.300000+01:00",
+    "temperature": 22.2625350952148
+  },
+  {
+    "event_id": "P-e21ffaa5673a81842572361f",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T23:05:14.483000+01:00",
+    "temperature": 23.6353454589844
+  },
+  {
+    "event_id": "P-d5ba9f7b78e673e5292b1a60",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T23:05:14.483000+01:00",
+    "temperature": 23.4637451171875
+  },
+  {
+    "event_id": "P-01c7428afc8f5600a7fa5913",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T23:05:14.483000+01:00",
+    "temperature": 22.6700820922852
+  },
+  {
+    "event_id": "P-20d72e5e630b38519c0e6fcd",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T23:05:14.483000+01:00",
+    "temperature": 22.6057357788086
+  },
+  {
+    "event_id": "P-abd401176749a74bc4c5e484",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T23:05:14.483000+01:00",
+    "temperature": 24.8901824951172
+  },
+  {
+    "event_id": "P-dd89272cb95558678e02d942",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T23:05:14.483000+01:00",
+    "temperature": 20.2140350341797
+  },
+  {
+    "event_id": "P-cf51c9626dce122562666b30",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T23:05:14.483000+01:00",
+    "temperature": 25.1583099365234
+  },
+  {
+    "event_id": "P-04ebd437d97dd3017f39a165",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T23:05:10.478000+01:00",
+    "temperature": 23.1419906616211
+  },
+  {
+    "event_id": "P-3e4c1cc83096ae7dd38cb657",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T23:05:10.478000+01:00",
+    "temperature": 24.5791549682617
+  },
+  {
+    "event_id": "P-e0966b4c93a0bf2c67160a73",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T23:05:10.478000+01:00",
+    "temperature": 22.1767272949219
+  },
+  {
+    "event_id": "P-cd1c9ef33f8bbaabf55b624b",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T23:05:10.478000+01:00",
+    "temperature": 21.8335266113281
+  },
+  {
+    "event_id": "P-f97ba772d40914f195f13ffb",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T23:05:06.473000+01:00",
+    "temperature": 22.9489364624023
+  },
+  {
+    "event_id": "P-8a085241d40bca2aa7de39b7",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T23:05:06.473000+01:00",
+    "temperature": 26.4345932006836
+  },
+  {
+    "event_id": "P-5f8c73c46177b2185aee1bbc",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T23:05:06.473000+01:00",
+    "temperature": 24.4075546264648
+  },
+  {
+    "event_id": "P-6436b7586e9f9138993c52e6",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T23:05:06.473000+01:00",
+    "temperature": 26.9494018554688
+  },
+  {
+    "event_id": "P-c079fa2685c4ea750df1699e",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T23:05:06.473000+01:00",
+    "temperature": 24.5255279541016
+  },
+  {
+    "event_id": "P-99e44cef4c1b2b5e94f37a95",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T23:05:06.473000+01:00",
+    "temperature": 23.9785461425781
+  },
+  {
+    "event_id": "P-ecb8362c9b375182b7f9ea16",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T23:05:06.473000+01:00",
+    "temperature": 25.072509765625
+  },
+  {
+    "event_id": "P-5789bbf091b3ac82cd9541db",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T23:05:06.473000+01:00",
+    "temperature": 25.4049835205078
+  },
+  {
+    "event_id": "P-1c64a7bf86378fc6c515fbaf",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T23:05:06.272000+01:00",
+    "temperature": 25.8554382324219
+  },
+  {
+    "event_id": "P-74de945a18316767d773b487",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T23:05:06.272000+01:00",
+    "temperature": 25.2333831787109
+  },
+  {
+    "event_id": "P-7c971df0c1cf570f45c16a38",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T23:05:02.468000+01:00",
+    "temperature": 26.3058929443359
+  },
+  {
+    "event_id": "P-87a439d5e0800630940927ed",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T23:05:02.468000+01:00",
+    "temperature": 22.5199356079102
+  },
+  {
+    "event_id": "P-d887f557d52f3f40a41061a6",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T23:05:02.468000+01:00",
+    "temperature": 22.7666091918945
+  },
+  {
+    "event_id": "P-de5a4423f5565fd919a85be2",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T23:05:02.468000+01:00",
+    "temperature": 22.5413818359375
+  },
+  {
+    "event_id": "P-1380717d3c7d8a94fbd89c4b",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T23:05:02.468000+01:00",
+    "temperature": 25.5229644775391
+  },
+  {
+    "event_id": "P-b9711c7d3257f0adcfdce292",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T23:05:02.468000+01:00",
+    "temperature": 25.1046829223633
+  },
+  {
+    "event_id": "P-a9685414b866b180f28e1b23",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T23:05:02.468000+01:00",
+    "temperature": 22.4448547363281
+  },
+  {
+    "event_id": "P-687f75d06036a16b8ccf9a81",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T23:05:02.468000+01:00",
+    "temperature": 25.7374649047852
+  },
+  {
+    "event_id": "P-f0d117e64945837ca0677e85",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T23:05:02.468000+01:00",
+    "temperature": 25.9948654174805
+  },
+  {
+    "event_id": "P-72a3c9b1bc6ca3fe9d5aa9a6",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T23:05:02.468000+01:00",
+    "temperature": 26.7027206420898
+  },
+  {
+    "event_id": "P-3753b2ed84bc31ec461b008e",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T23:05:02.266000+01:00",
+    "temperature": 21.6619262695312
+  },
+  {
+    "event_id": "P-619b3c54efa9581f05cf6d8e",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T23:05:02.266000+01:00",
+    "temperature": 26.2737197875977
+  },
+  {
+    "event_id": "P-08345582ac86585d486d6f61",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T23:05:02.266000+01:00",
+    "temperature": 25.9626922607422
+  },
+  {
+    "event_id": "P-d612674ae7869e8cd3e48a55",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T23:05:02.266000+01:00",
+    "temperature": 26.531120300293
+  },
+  {
+    "event_id": "P-b1f675f6eba8da24241ecdfc",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T23:04:58.463000+01:00",
+    "temperature": 23.8283920288086
+  },
+  {
+    "event_id": "P-f2a3892f628d1e9cb93d5277",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T23:04:58.463000+01:00",
+    "temperature": 23.1956176757812
+  },
+  {
+    "event_id": "P-fd28969c167fbd8f7145750a",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T23:04:58.463000+01:00",
+    "temperature": 26.6276473999023
+  },
+  {
+    "event_id": "P-8fc0a6f7584051a9629c12fa",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T23:02:26.210000+01:00",
+    "temperature": 24.3968276977539
+  },
+  {
+    "event_id": "P-9860f7f98141fd9cd2c05207",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T23:02:26.210000+01:00",
+    "temperature": 24.0
+  },
+  {
+    "event_id": "P-92b4c5bad9542de21f53fd7c",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T23:02:26.210000+01:00",
+    "temperature": 24.8151016235352
+  },
+  {
+    "event_id": "P-04e4a4d333be890b33ff1780",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T23:02:26.210000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-2be288ed836d759d4134864a",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T23:02:26.210000+01:00",
+    "temperature": 23.3564910888672
+  },
+  {
+    "event_id": "P-52a6373bdb9f3057832e1992",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T23:02:26.210000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-438b4595bbe8f3720d148750",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T23:02:26.210000+01:00",
+    "temperature": 23.4101181030273
+  },
+  {
+    "event_id": "P-8b2c7f472f35e557ed836a6b",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T23:02:26.210000+01:00",
+    "temperature": 22.9060363769531
+  },
+  {
+    "event_id": "P-8e0c6954c6f50371b7cf9984",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T23:02:26.210000+01:00",
+    "temperature": 22.7880630493164
+  },
+  {
+    "event_id": "P-3cae0a44a1d8291497e65653",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T23:02:26.031000+01:00",
+    "temperature": 22.0480270385742
+  },
+  {
+    "event_id": "P-8586d28d6f1e58dd2478382c",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T23:02:26.031000+01:00",
+    "temperature": 23.4422912597656
+  },
+  {
+    "event_id": "P-ce3473018b54ed175f2e6c7c",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T23:02:22.195000+01:00",
+    "temperature": 25.4693374633789
+  },
+  {
+    "event_id": "P-819d7296cae6dba99be6b7ac",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T23:02:22.195000+01:00",
+    "temperature": 23.2706909179688
+  },
+  {
+    "event_id": "P-d05a3a41f6c41529c419adbe",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T23:02:22.195000+01:00",
+    "temperature": 22.3697814941406
+  },
+  {
+    "event_id": "P-b1ffeb5d5584bf9a9f35dbf9",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T23:02:22.195000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-2489a40ced7efa9b836c3f60",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T23:02:22.195000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-73d07f8174b3587ffb57c038",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T23:02:22.195000+01:00",
+    "temperature": 22.4341354370117
+  },
+  {
+    "event_id": "P-cbab1c27a786cc0c09f301bd",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T23:02:22.195000+01:00",
+    "temperature": 22.9382095336914
+  },
+  {
+    "event_id": "P-93002f3d0fae4a5fb87c42a3",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T23:02:22.023000+01:00",
+    "temperature": 22.2625350952148
+  },
+  {
+    "event_id": "P-1ecdbcd853c5b00e782de9e5",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T23:02:22.023000+01:00",
+    "temperature": 24.7507553100586
+  },
+  {
+    "event_id": "P-35949eec8aebd5119d9e2c8b",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T23:02:22.023000+01:00",
+    "temperature": 22.3376083374023
+  },
+  {
+    "event_id": "P-8aeb06291d21359c071317b2",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T23:02:18.187000+01:00",
+    "temperature": 23.313591003418
+  },
+  {
+    "event_id": "P-c04247de49487e2626890e75",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T22:55:21.270000+01:00",
+    "temperature": 24.9545288085938
+  },
+  {
+    "event_id": "P-375e459cc9a7ebf55a07683e",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T22:55:21.270000+01:00",
+    "temperature": 22.5950088500977
+  },
+  {
+    "event_id": "P-905a4cef0fe268ea90b15abc",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T22:55:21.270000+01:00",
+    "temperature": 24.375373840332
+  },
+  {
+    "event_id": "P-af301e5e1c1c74af30327a90",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T22:55:21.270000+01:00",
+    "temperature": 22.241081237793
+  },
+  {
+    "event_id": "P-4a5215afca3f8fc74f4d7794",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T22:55:17.422000+01:00",
+    "temperature": 23.4637451171875
+  },
+  {
+    "event_id": "P-d31f08e550935107b12c0bf0",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T22:55:17.422000+01:00",
+    "temperature": 22.5842819213867
+  },
+  {
+    "event_id": "P-70ff49a0966a65b3dbb56e05",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T22:55:17.422000+01:00",
+    "temperature": 22.6379089355469
+  },
+  {
+    "event_id": "P-a9a21b9dfd7c03ea74a56c49",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T22:55:17.422000+01:00",
+    "temperature": 23.6246185302734
+  },
+  {
+    "event_id": "P-f02adb630059ec2ad5d287d9",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T22:55:13.413000+01:00",
+    "temperature": 24.8794555664062
+  },
+  {
+    "event_id": "P-a01875aadfa99f4120c462a0",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T22:55:13.413000+01:00",
+    "temperature": 20.3427352905273
+  },
+  {
+    "event_id": "P-7191a7922a2c38cb384cb09d",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T22:55:13.413000+01:00",
+    "temperature": 25.1690292358398
+  },
+  {
+    "event_id": "P-2465db198bac0ee2b1d3a464",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T22:55:13.413000+01:00",
+    "temperature": 23.152717590332
+  },
+  {
+    "event_id": "P-68b2a6c9eb0482fd488ea7c9",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T22:55:13.413000+01:00",
+    "temperature": 24.611328125
+  },
+  {
+    "event_id": "P-b74319ecf8ed482e31164839",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T22:55:13.413000+01:00",
+    "temperature": 22.1660079956055
+  },
+  {
+    "event_id": "P-965358f46efd846ed7ce2987",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T22:55:13.413000+01:00",
+    "temperature": 21.8013534545898
+  },
+  {
+    "event_id": "P-e9d726b708d5ee701f6e0e7d",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 24.2574005126953
+  },
+  {
+    "event_id": "P-8a9bd95cc9c3a1689813ed0b",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 26.4345932006836
+  },
+  {
+    "event_id": "P-33a3751903012c38d2893034",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 24.4075546264648
+  },
+  {
+    "event_id": "P-e6db245756ff141be25b567d",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 26.9279479980469
+  },
+  {
+    "event_id": "P-dc63a36fd1cf8d6a9b94cd5a",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 24.5469741821289
+  },
+  {
+    "event_id": "P-09fc41f11fa2c9e5fa8037a6",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 23.9892730712891
+  },
+  {
+    "event_id": "P-fc02106f2445619db4140a64",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 25.0832290649414
+  },
+  {
+    "event_id": "P-3328fb97a7f9eda41beba8e0",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 25.3620834350586
+  },
+  {
+    "event_id": "P-d0333fe4407cc666c4e019a4",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 26.2737197875977
+  },
+  {
+    "event_id": "P-1699fa66904ac7bf9ee8e292",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 22.7666091918945
+  },
+  {
+    "event_id": "P-6d76d8d524267ab286706961",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 22.5521087646484
+  },
+  {
+    "event_id": "P-4b874dff78f313f3a6d838d3",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T22:55:05.386000+01:00",
+    "temperature": 22.5092086791992
+  },
+  {
+    "event_id": "P-205c31890fcd78f889a5b2a6",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T22:55:05.233000+01:00",
+    "temperature": 25.8554382324219
+  },
+  {
+    "event_id": "P-208cfed0bf75a8baea5e287b",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T22:55:05.233000+01:00",
+    "temperature": 25.2333831787109
+  },
+  {
+    "event_id": "P-b7f9dee53863202bf0c5a7cd",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T22:55:05.233000+01:00",
+    "temperature": 21.9836807250977
+  },
+  {
+    "event_id": "P-4ba1012ce23c5fe87e9c9d5c",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T22:55:05.233000+01:00",
+    "temperature": 26.2308197021484
+  },
+  {
+    "event_id": "P-77e07f7c93d34dcc4c6b51bf",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T22:55:05.233000+01:00",
+    "temperature": 26.5740203857422
+  },
+  {
+    "event_id": "P-b5b5910955808a41a24a3fc3",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T22:55:05.233000+01:00",
+    "temperature": 25.9841384887695
+  },
+  {
+    "event_id": "P-7ba5872d5c91900c9e451b74",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T22:55:01.379000+01:00",
+    "temperature": 25.5229644775391
+  },
+  {
+    "event_id": "P-ed3ea45611f537481e6ae3d6",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T22:55:01.379000+01:00",
+    "temperature": 25.1261291503906
+  },
+  {
+    "event_id": "P-24ccafd353853c1cfc546b0a",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T22:55:01.379000+01:00",
+    "temperature": 22.8095092773438
+  },
+  {
+    "event_id": "P-e75d5ca4bf22224fda0a180f",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T22:55:01.379000+01:00",
+    "temperature": 25.7374649047852
+  },
+  {
+    "event_id": "P-213be88fe582f5dffc6d316e",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T22:55:01.379000+01:00",
+    "temperature": 26.0270385742188
+  },
+  {
+    "event_id": "P-ee88917580e893c2e750f499",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T22:55:01.379000+01:00",
+    "temperature": 26.7241744995117
+  },
+  {
+    "event_id": "P-8350f90817c23126b661ff6c",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T22:55:01.379000+01:00",
+    "temperature": 23.8176727294922
+  },
+  {
+    "event_id": "P-b0f42d9ea7c1dc4e6278d239",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T22:55:01.379000+01:00",
+    "temperature": 23.313591003418
+  },
+  {
+    "event_id": "P-e5ddaa87ed4f8ec5bfc82906",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T22:54:57.372000+01:00",
+    "temperature": 26.4989471435547
+  },
+  {
+    "event_id": "P-c679dd4e27d8ffda10effffd",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 24.3110275268555
+  },
+  {
+    "event_id": "P-73bbd3aa5baf27ef444efce4",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 23.6782455444336
+  },
+  {
+    "event_id": "P-fcea6ba76369aae9f96de3cb",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 24.8043823242188
+  },
+  {
+    "event_id": "P-37d2d525e63cd14aab0f4c3c",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-b834d4f0f9b99a5c39f03e7d",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 23.3564910888672
+  },
+  {
+    "event_id": "P-779168ff12dad0878c4bbd2a",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-582f39edc5e0229499af6c18",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 23.3779449462891
+  },
+  {
+    "event_id": "P-040e9a103f47b00b4543fe5e",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 22.9167633056641
+  },
+  {
+    "event_id": "P-f11318240f7c71c9ba315b36",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 22.8309631347656
+  },
+  {
+    "event_id": "P-a45cf52b5027961d8cb5b953",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 25.4907836914062
+  },
+  {
+    "event_id": "P-35219498dc68ea1d308573a9",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 23.1956176757812
+  },
+  {
+    "event_id": "P-fdf75c8135af0acccddbad01",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 22.5092086791992
+  },
+  {
+    "event_id": "P-12c4f623ce9454efd56b0a50",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-a3c7d430e2cb06d2247ca39c",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T22:52:25.139000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-a6a91e4beb73a8ff8800a1c6",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T22:52:24.981000+01:00",
+    "temperature": 20.9647979736328
+  },
+  {
+    "event_id": "P-e4059867bc14f5246556736b",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T22:52:24.981000+01:00",
+    "temperature": 23.1634368896484
+  },
+  {
+    "event_id": "P-4d0da7609fb21526d581f61a",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T22:52:21.136000+01:00",
+    "temperature": 22.5628356933594
+  },
+  {
+    "event_id": "P-3efc466c189ba913e47ae127",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T22:52:21.136000+01:00",
+    "temperature": 23.1419906616211
+  },
+  {
+    "event_id": "P-2be85d7d2f2c445164b0393c",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T22:52:21.136000+01:00",
+    "temperature": 23.4422912597656
+  },
+  {
+    "event_id": "P-abe1f8aae28cb848108c6d48",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T22:52:20.975000+01:00",
+    "temperature": 22.0909271240234
+  },
+  {
+    "event_id": "P-2f8100040a0f2322fb968fde",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T22:52:20.975000+01:00",
+    "temperature": 24.611328125
+  },
+  {
+    "event_id": "P-1a7afda57633324d18a8b928",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T22:52:20.975000+01:00",
+    "temperature": 22.46630859375
+  },
+  {
+    "event_id": "P-cf07b733653e81c93e3628a8",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T22:45:20.174000+01:00",
+    "temperature": 24.997428894043
+  },
+  {
+    "event_id": "P-041521d136d9240d022561df",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T22:45:20.174000+01:00",
+    "temperature": 22.7451629638672
+  },
+  {
+    "event_id": "P-1697782863863db1333ae7e7",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T22:45:20.174000+01:00",
+    "temperature": 24.4075546264648
+  },
+  {
+    "event_id": "P-e9cd6ac4c5892e057aff411c",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T22:45:20.174000+01:00",
+    "temperature": 22.3697814941406
+  },
+  {
+    "event_id": "P-b111620f897b2a185aa003f4",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T22:45:16.195000+01:00",
+    "temperature": 23.5066452026367
+  },
+  {
+    "event_id": "P-a5f1dfa414cea4a76936706d",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T22:45:16.195000+01:00",
+    "temperature": 22.4770355224609
+  },
+  {
+    "event_id": "P-3d6be84d4662940670093a5c",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T22:45:16.195000+01:00",
+    "temperature": 22.691535949707
+  },
+  {
+    "event_id": "P-1055d9a6e26529000ad28c25",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T22:45:16.195000+01:00",
+    "temperature": 23.6246185302734
+  },
+  {
+    "event_id": "P-c104fa5d15104056109ee3ca",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T22:45:16.195000+01:00",
+    "temperature": 24.8794555664062
+  },
+  {
+    "event_id": "P-709431f5b4c7535c70a02dda",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T22:45:16.195000+01:00",
+    "temperature": 20.7610168457031
+  },
+  {
+    "event_id": "P-78c1d8001efb2b6c6c65c3f2",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T22:45:12.190000+01:00",
+    "temperature": 25.1046829223633
+  },
+  {
+    "event_id": "P-025d54479fea1c51f9be2e1b",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T22:45:12.190000+01:00",
+    "temperature": 23.152717590332
+  },
+  {
+    "event_id": "P-8552d98bbfaa72c7ad20e415",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T22:45:12.190000+01:00",
+    "temperature": 24.6542282104492
+  },
+  {
+    "event_id": "P-63027ec86d3cb6a8a8fb3c5c",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T22:45:12.190000+01:00",
+    "temperature": 22.1660079956055
+  },
+  {
+    "event_id": "P-ffed7396b4e5b736d166d8ac",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T22:45:12.190000+01:00",
+    "temperature": 21.7691802978516
+  },
+  {
+    "event_id": "P-b351ed931a5b1b03ab80e2bf",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T22:45:08.186000+01:00",
+    "temperature": 23.6567916870117
+  },
+  {
+    "event_id": "P-178f96f08bdf9b332692166a",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T22:45:08.186000+01:00",
+    "temperature": 26.4667663574219
+  },
+  {
+    "event_id": "P-9e0f962885f00d46326b3ca7",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T22:45:08.159000+01:00",
+    "temperature": 25.8983383178711
+  },
+  {
+    "event_id": "P-07d50cf047f87d6de79daaa1",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 24.386100769043
+  },
+  {
+    "event_id": "P-c53cc6d7e6e2dc30cf92975f",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 26.9065017700195
+  },
+  {
+    "event_id": "P-3bf868c0e3992918b721902f",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 24.5362548828125
+  },
+  {
+    "event_id": "P-b3cceeeede1039c77d1b09b0",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 23.9892730712891
+  },
+  {
+    "event_id": "P-be2c574e59a43a0efefeb3a9",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 25.0617828369141
+  },
+  {
+    "event_id": "P-3a2a77317e84beab02c14a2c",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 25.3835372924805
+  },
+  {
+    "event_id": "P-5702929535444ee002a96dea",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 26.295166015625
+  },
+  {
+    "event_id": "P-265c404757228fdfaa937eee",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 22.7880630493164
+  },
+  {
+    "event_id": "P-831d0258577a401b7d75cecb",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 22.5628356933594
+  },
+  {
+    "event_id": "P-0a944e039c1735671cf38cfd",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 22.5092086791992
+  },
+  {
+    "event_id": "P-4c89a3d7b88d2e822c420d70",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 25.5229644775391
+  },
+  {
+    "event_id": "P-158246044a7f5122742f5454",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T22:45:04.181000+01:00",
+    "temperature": 25.1475830078125
+  },
+  {
+    "event_id": "P-4f3ea1eb1d4772a834a0c614",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T22:45:04.155000+01:00",
+    "temperature": 25.2762832641602
+  },
+  {
+    "event_id": "P-c76f67bffde3f67032346743",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T22:45:04.155000+01:00",
+    "temperature": 22.1660079956055
+  },
+  {
+    "event_id": "P-40e56ae02026360ee0959a91",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T22:45:04.155000+01:00",
+    "temperature": 26.1664657592773
+  },
+  {
+    "event_id": "P-8d3905f3aefe2777e83766e2",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T22:45:04.155000+01:00",
+    "temperature": 26.5740203857422
+  },
+  {
+    "event_id": "P-7c3b2118410ff2adc5edbf82",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T22:45:04.155000+01:00",
+    "temperature": 25.9841384887695
+  },
+  {
+    "event_id": "P-5aa6a884a097aa11be6b6408",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T22:45:00.175000+01:00",
+    "temperature": 23.1419906616211
+  },
+  {
+    "event_id": "P-c2057cd0b2214981ab4ee086",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T22:45:00.175000+01:00",
+    "temperature": 25.7803649902344
+  },
+  {
+    "event_id": "P-c589fddc489b1f53d11742c1",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T22:45:00.175000+01:00",
+    "temperature": 26.0592193603516
+  },
+  {
+    "event_id": "P-7689e5bc80a2bc807098c69b",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T22:45:00.175000+01:00",
+    "temperature": 26.75634765625
+  },
+  {
+    "event_id": "P-5d9d6b838639a234970d96e8",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T22:45:00.175000+01:00",
+    "temperature": 23.8176727294922
+  },
+  {
+    "event_id": "P-fe458aa75fc96a1ce47baf01",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T22:45:00.175000+01:00",
+    "temperature": 23.4208450317383
+  },
+  {
+    "event_id": "P-a72595c450da423e51d9f6cd",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T22:45:00.175000+01:00",
+    "temperature": 26.4560470581055
+  },
+  {
+    "event_id": "P-80826669ccfa74060073c2e7",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T22:42:27.904000+01:00",
+    "temperature": 20.2247619628906
+  },
+  {
+    "event_id": "P-7a0a6da496784a8a51acc9c8",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T22:42:27.817000+01:00",
+    "temperature": 24.3110275268555
+  },
+  {
+    "event_id": "P-c85a62ce7ef9e4bcaf91c12d",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T22:42:23.893000+01:00",
+    "temperature": 22.9703903198242
+  },
+  {
+    "event_id": "P-716fc5849bd4d1bc2374e02d",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T22:42:23.893000+01:00",
+    "temperature": 22.0158538818359
+  },
+  {
+    "event_id": "P-8dcb5b72e781851cbb6e1554",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T22:42:23.893000+01:00",
+    "temperature": 24.4933547973633
+  },
+  {
+    "event_id": "P-fcec5678e600cd6e6de54cda",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": 23.4851913452148
+  },
+  {
+    "event_id": "P-aa6e64c6a72d49077d3cd549",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": 24.8043823242188
+  },
+  {
+    "event_id": "P-1a00b92ef02bef791fa537e7",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-3aa66eff04e30fa09687a99f",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": 23.3564910888672
+  },
+  {
+    "event_id": "P-712ba9c34683b7485b452514",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-5e38b67af11abe4ae6242e18",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": 23.3457641601562
+  },
+  {
+    "event_id": "P-45d7c3e858b5b962f0730eb8",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": 22.9167633056641
+  },
+  {
+    "event_id": "P-a8d837c33d2dbc22fd8583f9",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": 22.8416900634766
+  },
+  {
+    "event_id": "P-e065fa177232057250aa31ec",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": 25.5229644775391
+  },
+  {
+    "event_id": "P-767507cfb318f375b5daf938",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": 23.2063369750977
+  },
+  {
+    "event_id": "P-9a8bf3430b2485d104110539",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": 22.6379089355469
+  },
+  {
+    "event_id": "P-f316c4e25c25e90683008d7c",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-85f639dc20a230fcdf5922e7",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T22:42:23.803000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-fc15ab500273a1ee8d57893d",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T22:42:19.889000+01:00",
+    "temperature": 22.5199356079102
+  },
+  {
+    "event_id": "P-547319289712a0ad71337f4b",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T22:42:19.793000+01:00",
+    "temperature": 22.6057357788086
+  },
+  {
+    "event_id": "P-250e2000d35a2a3ac56a120e",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T22:42:19.793000+01:00",
+    "temperature": 23.1956176757812
+  },
+  {
+    "event_id": "P-85a25349d0e2ace81a55a9a1",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T22:42:19.793000+01:00",
+    "temperature": 23.4851913452148
+  },
+  {
+    "event_id": "P-1283237466a7fe50ff958cd4",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T22:35:19.184000+01:00",
+    "temperature": 24.997428894043
+  },
+  {
+    "event_id": "P-1919e07be525043fccf05f8f",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T22:35:19.184000+01:00",
+    "temperature": 22.7773361206055
+  },
+  {
+    "event_id": "P-f9d91602b65dfb49dcb3e007",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T22:35:19.184000+01:00",
+    "temperature": 24.3968276977539
+  },
+  {
+    "event_id": "P-5df017171c046a3e7e978b67",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T22:35:19.184000+01:00",
+    "temperature": 22.4448547363281
+  },
+  {
+    "event_id": "P-fecd298015e58bdcda9940fd",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T22:35:14.641000+01:00",
+    "temperature": 23.5066452026367
+  },
+  {
+    "event_id": "P-7ecd008c3234268418c2be44",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T22:35:14.641000+01:00",
+    "temperature": 22.5306625366211
+  },
+  {
+    "event_id": "P-b941c0bf9943d9c312747f28",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T22:35:14.641000+01:00",
+    "temperature": 22.702262878418
+  },
+  {
+    "event_id": "P-81153384ffd8681c1bcd0ce1",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T22:35:14.641000+01:00",
+    "temperature": 23.6889724731445
+  },
+  {
+    "event_id": "P-5c06c8b12d54ac212f0f9ab4",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T22:35:14.641000+01:00",
+    "temperature": 20.8039169311523
+  },
+  {
+    "event_id": "P-e67e09e978609f654f94297d",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T22:35:14.641000+01:00",
+    "temperature": 25.1046829223633
+  },
+  {
+    "event_id": "P-f921baf94061f797360804ae",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T22:35:14.641000+01:00",
+    "temperature": 24.8794555664062
+  },
+  {
+    "event_id": "P-9d39156a4e4b6db4010dfb37",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T22:35:10.635000+01:00",
+    "temperature": 23.1634368896484
+  },
+  {
+    "event_id": "P-30172c12cbe052806ff9586d",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T22:35:10.635000+01:00",
+    "temperature": 24.6756820678711
+  },
+  {
+    "event_id": "P-904874f85d210c985fdf7dc0",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T22:35:10.635000+01:00",
+    "temperature": 22.1981811523438
+  },
+  {
+    "event_id": "P-93b3389034f30ae97c0af14d",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T22:35:10.635000+01:00",
+    "temperature": 21.7691802978516
+  },
+  {
+    "event_id": "P-41a6ebe77c78be2a5c592655",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T22:35:07.168000+01:00",
+    "temperature": 25.919792175293
+  },
+  {
+    "event_id": "P-f2ab06314ba97d111aa54ece",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T22:35:06.594000+01:00",
+    "temperature": 23.3564910888672
+  },
+  {
+    "event_id": "P-af14714a9e961492f91fb0a2",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T22:35:06.594000+01:00",
+    "temperature": 26.520393371582
+  },
+  {
+    "event_id": "P-361f7c47d3cbb8a820470534",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T22:35:06.594000+01:00",
+    "temperature": 24.386100769043
+  },
+  {
+    "event_id": "P-269b7355d8c2bef204cfdec1",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T22:35:06.594000+01:00",
+    "temperature": 26.9386749267578
+  },
+  {
+    "event_id": "P-297dfe9231f20dab9fe97907",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T22:35:06.594000+01:00",
+    "temperature": 24.5362548828125
+  },
+  {
+    "event_id": "P-a2b35b76fed4a58257ec445e",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T22:35:06.594000+01:00",
+    "temperature": 24.0
+  },
+  {
+    "event_id": "P-ebd6994c2e758ee51d149546",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T22:35:06.594000+01:00",
+    "temperature": 25.0617828369141
+  },
+  {
+    "event_id": "P-f377f5fa29086374ce4f8057",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T22:35:06.594000+01:00",
+    "temperature": 25.4049835205078
+  },
+  {
+    "event_id": "P-1af1bbba269c0b3100cf94fb",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T22:35:03.158000+01:00",
+    "temperature": 25.3084564208984
+  },
+  {
+    "event_id": "P-b12f5b0b3ceb4a598b96fcad",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T22:35:03.158000+01:00",
+    "temperature": 22.1445541381836
+  },
+  {
+    "event_id": "P-7f018fc80bb8109d07253997",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T22:35:03.158000+01:00",
+    "temperature": 26.0592193603516
+  },
+  {
+    "event_id": "P-f0671fbd9480c4e36a7f9258",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T22:35:03.158000+01:00",
+    "temperature": 26.6169204711914
+  },
+  {
+    "event_id": "P-417197667ea19aaf6e813fdf",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T22:35:03.158000+01:00",
+    "temperature": 26.0163192749023
+  },
+  {
+    "event_id": "P-299f3743da52ed1e6fa9291f",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T22:35:02.587000+01:00",
+    "temperature": 26.2308197021484
+  },
+  {
+    "event_id": "P-729d0c79f8e3581afce14239",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T22:35:02.587000+01:00",
+    "temperature": 22.8095092773438
+  },
+  {
+    "event_id": "P-1459b6300e58b2a414efa216",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T22:35:02.587000+01:00",
+    "temperature": 22.5735626220703
+  },
+  {
+    "event_id": "P-6fa531589b67c83f2c074ebf",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T22:35:02.587000+01:00",
+    "temperature": 22.5306625366211
+  },
+  {
+    "event_id": "P-66c4ab6e268bfe05dacb0218",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T22:35:02.587000+01:00",
+    "temperature": 25.5229644775391
+  },
+  {
+    "event_id": "P-e131e2e92d56e5d4a0c3587e",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T22:35:02.587000+01:00",
+    "temperature": 25.2012100219727
+  },
+  {
+    "event_id": "P-a1cada146bf4011f1e1c3e77",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T22:35:02.587000+01:00",
+    "temperature": 23.0883636474609
+  },
+  {
+    "event_id": "P-c7ec634d99a0c4e8510ab264",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T22:35:02.587000+01:00",
+    "temperature": 25.8232650756836
+  },
+  {
+    "event_id": "P-93166a2a957128f010c05240",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T22:35:02.587000+01:00",
+    "temperature": 26.0913925170898
+  },
+  {
+    "event_id": "P-d6caa8ad7b2f5135d19bab76",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T22:35:02.587000+01:00",
+    "temperature": 26.8207015991211
+  },
+  {
+    "event_id": "P-0b4d816e368402003d0c657b",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T22:34:58.580000+01:00",
+    "temperature": 23.8283920288086
+  },
+  {
+    "event_id": "P-8f71582be37cf7c6d4eced1a",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T22:34:58.580000+01:00",
+    "temperature": 23.4315643310547
+  },
+  {
+    "event_id": "P-7fb22faa6a6fecd2ef0b00cd",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T22:34:58.580000+01:00",
+    "temperature": 26.4560470581055
+  },
+  {
+    "event_id": "P-170a275fe3eb208383fe39e7",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T22:32:26.924000+01:00",
+    "temperature": 20.5143432617188
+  },
+  {
+    "event_id": "P-c74a006c8e219d45632d76d5",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T22:32:26.924000+01:00",
+    "temperature": 23.0025634765625
+  },
+  {
+    "event_id": "P-436e362bd08f98493e4f1490",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T22:32:26.261000+01:00",
+    "temperature": 24.386100769043
+  },
+  {
+    "event_id": "P-b33a409d473cba3824af09b6",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T22:32:26.261000+01:00",
+    "temperature": 23.5280914306641
+  },
+  {
+    "event_id": "P-8fc02e8c0b7d6034fc8d6e5f",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T22:32:26.261000+01:00",
+    "temperature": 24.8151016235352
+  },
+  {
+    "event_id": "P-4255c8a0d642bfffdfcfd1f2",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T22:32:26.261000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-ca2b4d32544d44c7c3b449fe",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T22:32:26.261000+01:00",
+    "temperature": 23.3350448608398
+  },
+  {
+    "event_id": "P-4e506b847342d6d0822783f2",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T22:32:26.261000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-8b61ff73ee60600daf71c4c2",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T22:32:26.261000+01:00",
+    "temperature": 23.3564910888672
+  },
+  {
+    "event_id": "P-a2aaf1fcdfc1cf37826928a9",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T22:32:26.261000+01:00",
+    "temperature": 22.927490234375
+  },
+  {
+    "event_id": "P-37cf49f5d30da28b26ebf70d",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T22:32:26.261000+01:00",
+    "temperature": 22.8738632202148
+  },
+  {
+    "event_id": "P-7e87d26321bf3a1aad42720c",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T22:32:22.916000+01:00",
+    "temperature": 24.5469741821289
+  },
+  {
+    "event_id": "P-6bae8412da4f065b7812c27a",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T22:32:22.916000+01:00",
+    "temperature": 22.080207824707
+  },
+  {
+    "event_id": "P-2e0dac10bbe9fb3df9b0cacc",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T22:32:22.916000+01:00",
+    "temperature": 22.5413818359375
+  },
+  {
+    "event_id": "P-8097a7f8ef7657738731ee06",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T22:32:22.241000+01:00",
+    "temperature": 25.5336837768555
+  },
+  {
+    "event_id": "P-131759b5a059e1b255dead77",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T22:32:22.241000+01:00",
+    "temperature": 23.2492370605469
+  },
+  {
+    "event_id": "P-e6c3430ea8397242c8471ec4",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T22:32:22.241000+01:00",
+    "temperature": 22.6379089355469
+  },
+  {
+    "event_id": "P-efb6239aeaace9db67fd37d4",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T22:32:22.241000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-150f07d3d453b05c27f9f132",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T22:32:22.241000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-418aee19ea498149ad61c02d",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T22:32:22.241000+01:00",
+    "temperature": 22.5950088500977
+  },
+  {
+    "event_id": "P-f37baee9d2133dd5fb2881b6",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T22:32:22.241000+01:00",
+    "temperature": 23.1848907470703
+  },
+  {
+    "event_id": "P-73881133bd3a852a0741c41c",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T22:32:18.226000+01:00",
+    "temperature": 23.4530181884766
+  },
+  {
+    "event_id": "P-f24995e4f7a8040b6e43271f",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T22:25:18.250000+01:00",
+    "temperature": 24.9759826660156
+  },
+  {
+    "event_id": "P-dd5ab10acf98f66a5682a864",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T22:25:18.250000+01:00",
+    "temperature": 22.852409362793
+  },
+  {
+    "event_id": "P-4737ba1750a325e6b5ebf422",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T22:25:18.250000+01:00",
+    "temperature": 24.4182739257812
+  },
+  {
+    "event_id": "P-839f5d47d29e87860a4bf2b6",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T22:25:18.250000+01:00",
+    "temperature": 22.46630859375
+  },
+  {
+    "event_id": "P-885763bc51ebf96f8a3db1c9",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T22:25:17.339000+01:00",
+    "temperature": 22.7129821777344
+  },
+  {
+    "event_id": "P-f526b689c6e08e7cf72dd56c",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T22:25:17.339000+01:00",
+    "temperature": 22.6808090209961
+  },
+  {
+    "event_id": "P-69cd0d2099c0576603e534f9",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T22:25:17.339000+01:00",
+    "temperature": 23.7533187866211
+  },
+  {
+    "event_id": "P-eee78ef1015a9703d77effec",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T22:25:17.339000+01:00",
+    "temperature": 23.5066452026367
+  },
+  {
+    "event_id": "P-a6d8e4f0f8ce4296f7da8600",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T22:25:13.333000+01:00",
+    "temperature": 24.8901824951172
+  },
+  {
+    "event_id": "P-2bcdd9c942b1fe8fd79b69cb",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T22:25:13.333000+01:00",
+    "temperature": 20.7181167602539
+  },
+  {
+    "event_id": "P-505d266cc40e75d54052cda1",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T22:25:13.333000+01:00",
+    "temperature": 25.1797561645508
+  },
+  {
+    "event_id": "P-71e22d418fbe81e77469f36c",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T22:25:13.333000+01:00",
+    "temperature": 23.1848907470703
+  },
+  {
+    "event_id": "P-3369784a12aedf23ad2bedea",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T22:25:13.333000+01:00",
+    "temperature": 24.7185821533203
+  },
+  {
+    "event_id": "P-d8645a7debc0853b0365c3f0",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T22:25:13.333000+01:00",
+    "temperature": 22.1981811523438
+  },
+  {
+    "event_id": "P-a2add6e89abb2bb14a7da82e",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T22:25:13.333000+01:00",
+    "temperature": 21.8013534545898
+  },
+  {
+    "event_id": "P-6dad9abeccd40a6f3e612628",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T22:25:06.233000+01:00",
+    "temperature": 25.9841384887695
+  },
+  {
+    "event_id": "P-87d251026cc11e64b167a9c7",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T22:25:06.233000+01:00",
+    "temperature": 25.3084564208984
+  },
+  {
+    "event_id": "P-3007a8b6a567b87dac0f7c79",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 23.7318725585938
+  },
+  {
+    "event_id": "P-692badc2d145f8248077810a",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 26.5418472290039
+  },
+  {
+    "event_id": "P-4722fdb05417dcbc6a7863b9",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 24.4075546264648
+  },
+  {
+    "event_id": "P-c38312ab12bfa9bf6eb958e9",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 26.9494018554688
+  },
+  {
+    "event_id": "P-8c0279cc384756aacf7eaa8f",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 24.5469741821289
+  },
+  {
+    "event_id": "P-da6c3f5c4e037bdb702584db",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 24.0
+  },
+  {
+    "event_id": "P-5e6f9fccf85482e4873f8868",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 25.0510559082031
+  },
+  {
+    "event_id": "P-adced30854b39bf84a4ed9af",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 25.4371566772461
+  },
+  {
+    "event_id": "P-f532f0cdcff0ae7fe700c811",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 26.1771926879883
+  },
+  {
+    "event_id": "P-f20c5462ecb43fd090b558ea",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 22.7987899780273
+  },
+  {
+    "event_id": "P-fea69953331858dc391da040",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 22.5735626220703
+  },
+  {
+    "event_id": "P-b94b0d01a33a683b96b35899",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T22:25:05.317000+01:00",
+    "temperature": 22.5306625366211
+  },
+  {
+    "event_id": "P-ed4848770ae373202b51278c",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T22:25:02.224000+01:00",
+    "temperature": 22.2732543945312
+  },
+  {
+    "event_id": "P-bb1b911b63b305079e798911",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T22:25:02.224000+01:00",
+    "temperature": 26.0592193603516
+  },
+  {
+    "event_id": "P-8fe74a33e5f6b29e9eb5e499",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T22:25:02.224000+01:00",
+    "temperature": 26.0270385742188
+  },
+  {
+    "event_id": "P-1bae536d5e3ddf157c0799a5",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T22:25:02.224000+01:00",
+    "temperature": 26.6490936279297
+  },
+  {
+    "event_id": "P-239aef4ac7bade9d2e79a753",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T22:25:01.309000+01:00",
+    "temperature": 25.5229644775391
+  },
+  {
+    "event_id": "P-052e6d546f231efe37293b40",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T22:25:01.309000+01:00",
+    "temperature": 25.1904830932617
+  },
+  {
+    "event_id": "P-f7186e8efb184f589367c199",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T22:25:01.309000+01:00",
+    "temperature": 23.0025634765625
+  },
+  {
+    "event_id": "P-84d98cbfcb2a210355212f45",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T22:25:01.309000+01:00",
+    "temperature": 25.8554382324219
+  },
+  {
+    "event_id": "P-4158f83d15f650bbabb29e76",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T22:25:01.309000+01:00",
+    "temperature": 26.1021194458008
+  },
+  {
+    "event_id": "P-2d71b2523307354b0a767df1",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T22:25:01.309000+01:00",
+    "temperature": 26.8207015991211
+  },
+  {
+    "event_id": "P-fa5e20303b32c03536d96571",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T22:25:01.309000+01:00",
+    "temperature": 23.8391189575195
+  },
+  {
+    "event_id": "P-05a7d11d1ca43ed1bb753b23",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T22:25:01.309000+01:00",
+    "temperature": 23.3779449462891
+  },
+  {
+    "event_id": "P-3725b43d08a67ba216e7418a",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T22:24:57.301000+01:00",
+    "temperature": 26.531120300293
+  },
+  {
+    "event_id": "P-88698fd3146c72c80a04945d",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T22:22:25.940000+01:00",
+    "temperature": 21.1900253295898
+  },
+  {
+    "event_id": "P-aa0d9936aef1747d0277c24b",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T22:22:25.940000+01:00",
+    "temperature": 23.1741638183594
+  },
+  {
+    "event_id": "P-88d0bc23699ed8f45dde78d0",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 24.5040740966797
+  },
+  {
+    "event_id": "P-76f3c9cfe7e4ce82c9a7baa9",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 23.774772644043
+  },
+  {
+    "event_id": "P-6aef06cccba822dccf31d9e1",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 24.8794555664062
+  },
+  {
+    "event_id": "P-60a415525587e0b41c9edca1",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 23.3457641601562
+  },
+  {
+    "event_id": "P-7c7b7cb004e418396af51fcc",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-663e16ff5108079208c38e8b",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-76e513101dbb95c4aafe22b0",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 23.3993911743164
+  },
+  {
+    "event_id": "P-c2761f73c92e038e590c68fe",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 22.9382095336914
+  },
+  {
+    "event_id": "P-ba5b7da6d234385d50b6a771",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 22.8953094482422
+  },
+  {
+    "event_id": "P-211e2284182b26a55433d53a",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 25.5658645629883
+  },
+  {
+    "event_id": "P-becfe95e7fa705c221bf5d41",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 23.2599639892578
+  },
+  {
+    "event_id": "P-c604730328c3b7f926ec7e50",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 22.6379089355469
+  },
+  {
+    "event_id": "P-ccbf0b93f4eb07846ba40c92",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-bc57d715dfc397505f681001",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T22:22:24.928000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-f5fab018507b211d1ed37e29",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T22:22:21.936000+01:00",
+    "temperature": 22.2947082519531
+  },
+  {
+    "event_id": "P-ed71a663730b0ed5aa985ab3",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T22:22:21.936000+01:00",
+    "temperature": 24.7293014526367
+  },
+  {
+    "event_id": "P-826c2529dd78530906da3f07",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T22:22:21.936000+01:00",
+    "temperature": 22.5413818359375
+  },
+  {
+    "event_id": "P-dc9e19f05451757d68c2fed2",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T22:22:20.918000+01:00",
+    "temperature": 22.5092086791992
+  },
+  {
+    "event_id": "P-bad1ca048486e09f67035a21",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T22:22:20.918000+01:00",
+    "temperature": 23.152717590332
+  },
+  {
+    "event_id": "P-3e3f3edd397234ec5dd098c9",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T22:22:20.918000+01:00",
+    "temperature": 23.4315643310547
+  },
+  {
+    "event_id": "P-a953171a3c7c6d6017d73bc1",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T22:15:21.262000+01:00",
+    "temperature": 24.9545288085938
+  },
+  {
+    "event_id": "P-5857bdaa4039578641bcedd2",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T22:15:21.262000+01:00",
+    "temperature": 22.9382095336914
+  },
+  {
+    "event_id": "P-3909c841cd6973d6e49e171d",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T22:15:21.262000+01:00",
+    "temperature": 24.4504547119141
+  },
+  {
+    "event_id": "P-c58e6ded38846eb57966e0bc",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T22:15:21.262000+01:00",
+    "temperature": 22.4126815795898
+  },
+  {
+    "event_id": "P-f23f2132083bf636487fa14f",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T22:15:15.892000+01:00",
+    "temperature": 23.5280914306641
+  },
+  {
+    "event_id": "P-dbbb3d98dac8c3a4bb741a46",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T22:15:15.892000+01:00",
+    "temperature": 22.8095092773438
+  },
+  {
+    "event_id": "P-c419dc60fc7dc704deed70ad",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T22:15:15.892000+01:00",
+    "temperature": 22.6593627929688
+  },
+  {
+    "event_id": "P-11718b96a14b1164b7f3bf5a",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T22:15:15.892000+01:00",
+    "temperature": 23.8283920288086
+  },
+  {
+    "event_id": "P-918885d87159f9a9a5cb05a9",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T22:15:15.892000+01:00",
+    "temperature": 24.9223556518555
+  },
+  {
+    "event_id": "P-26d7a117a345fb819db0a453",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T22:15:15.892000+01:00",
+    "temperature": 20.8789901733398
+  },
+  {
+    "event_id": "P-e2a906ae5e5b49d440e98f28",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T22:15:11.885000+01:00",
+    "temperature": 25.2119369506836
+  },
+  {
+    "event_id": "P-df108e3a813ee20ea7537835",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T22:15:11.885000+01:00",
+    "temperature": 23.1956176757812
+  },
+  {
+    "event_id": "P-8355c74fb6ebfd09e9a82b9e",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T22:15:11.885000+01:00",
+    "temperature": 24.7293014526367
+  },
+  {
+    "event_id": "P-8530d1ce159cb65ca6c14142",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T22:15:11.885000+01:00",
+    "temperature": 22.241081237793
+  },
+  {
+    "event_id": "P-c65dbc58a378ccfea73a9670",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T22:15:11.885000+01:00",
+    "temperature": 21.8120803833008
+  },
+  {
+    "event_id": "P-c77efac9217745ef826f4494",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T22:15:07.879000+01:00",
+    "temperature": 23.774772644043
+  },
+  {
+    "event_id": "P-d666d7cb303da9d9516c380f",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T22:15:07.879000+01:00",
+    "temperature": 26.5847473144531
+  },
+  {
+    "event_id": "P-113db3664a85c39e66ea9f94",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T22:15:05.238000+01:00",
+    "temperature": 26.0163192749023
+  },
+  {
+    "event_id": "P-1fa61322d3d6c622cc26ee68",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T22:15:05.238000+01:00",
+    "temperature": 25.3084564208984
+  },
+  {
+    "event_id": "P-64f5faeae922cc7c93c71afd",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T22:15:05.238000+01:00",
+    "temperature": 22.3161544799805
+  },
+  {
+    "event_id": "P-7a68900fbd170ec126381ce5",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T22:15:05.238000+01:00",
+    "temperature": 26.3809661865234
+  },
+  {
+    "event_id": "P-6f49ceeff58038f5c121b76c",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T22:15:05.238000+01:00",
+    "temperature": 26.6919937133789
+  },
+  {
+    "event_id": "P-ebb21fad1d5a87f743065ff7",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T22:15:05.238000+01:00",
+    "temperature": 26.0270385742188
+  },
+  {
+    "event_id": "P-32d3e503171ee3fc3f62bfee",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 24.4182739257812
+  },
+  {
+    "event_id": "P-ce253d8f8df35b0905d5b313",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 27.0244750976562
+  },
+  {
+    "event_id": "P-86d02cdb9c8655c407aa3501",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 24.5469741821289
+  },
+  {
+    "event_id": "P-51bb1caf31633ec88be1574c",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 24.0107192993164
+  },
+  {
+    "event_id": "P-7562a433a3fa0a172498b753",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 25.0510559082031
+  },
+  {
+    "event_id": "P-e24d9f3fe7611e28754ee35d",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 25.4800643920898
+  },
+  {
+    "event_id": "P-d659b6587af6855026e83b72",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 26.1557388305664
+  },
+  {
+    "event_id": "P-45197bb0000a6e409edc9d2a",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 22.8095092773438
+  },
+  {
+    "event_id": "P-0525f62ab583f45b921c7c32",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 22.5842819213867
+  },
+  {
+    "event_id": "P-ac8f607f1d38889fa44f1050",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 22.5521087646484
+  },
+  {
+    "event_id": "P-1ae438c7738a2586646f5b7b",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 25.5229644775391
+  },
+  {
+    "event_id": "P-9c6d3a962d025bc70da062ca",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 25.2012100219727
+  },
+  {
+    "event_id": "P-52963a19c08a27123b521ecb",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T22:15:03.866000+01:00",
+    "temperature": 23.0883636474609
+  },
+  {
+    "event_id": "P-34954348d432e8b134233efa",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T22:14:59.859000+01:00",
+    "temperature": 25.8983383178711
+  },
+  {
+    "event_id": "P-390bdc6c997a55bcdda534ac",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T22:14:59.859000+01:00",
+    "temperature": 26.1021194458008
+  },
+  {
+    "event_id": "P-c2685ec4ea57c8178be99eb1",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T22:14:59.859000+01:00",
+    "temperature": 26.8743209838867
+  },
+  {
+    "event_id": "P-4a8ea73a52ff495a57118075",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T22:14:59.859000+01:00",
+    "temperature": 23.4530181884766
+  },
+  {
+    "event_id": "P-0119e00034be3561e0b3b987",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T22:14:59.859000+01:00",
+    "temperature": 23.8498458862305
+  },
+  {
+    "event_id": "P-25c5c173c05b4f86b50f43ab",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T22:14:59.859000+01:00",
+    "temperature": 26.4560470581055
+  },
+  {
+    "event_id": "P-710244774a0c516d716ed9e4",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T22:12:27.509000+01:00",
+    "temperature": 24.5791549682617
+  },
+  {
+    "event_id": "P-d6b73319dc8c9fac01ad81b0",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T22:12:27.509000+01:00",
+    "temperature": 24.9545288085938
+  },
+  {
+    "event_id": "P-4e9799eaa032071702ea8815",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T22:12:27.509000+01:00",
+    "temperature": 23.8176727294922
+  },
+  {
+    "event_id": "P-43c762275d057a1072f61cbc",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T22:12:24.877000+01:00",
+    "temperature": 21.9836807250977
+  },
+  {
+    "event_id": "P-13380198cf11ee2682d453e1",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T22:12:24.877000+01:00",
+    "temperature": 23.2706909179688
+  },
+  {
+    "event_id": "P-97f07a073d05179a53196d0d",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T22:12:24.877000+01:00",
+    "temperature": 22.3376083374023
+  },
+  {
+    "event_id": "P-9e98cd8aa6f4df4a7dd5ba7f",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T22:12:23.495000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-d91e82032523b8c5bbdf6c1b",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T22:12:23.495000+01:00",
+    "temperature": 23.3564910888672
+  },
+  {
+    "event_id": "P-3fcbff065ddaf751d3a6e731",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T22:12:23.495000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-32f2b508900046f754ea4509",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T22:12:23.495000+01:00",
+    "temperature": 23.4101181030273
+  },
+  {
+    "event_id": "P-a1683340ed984519e846246e",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T22:12:23.495000+01:00",
+    "temperature": 22.9382095336914
+  },
+  {
+    "event_id": "P-9d38ff5f4d30fa033edbfd5e",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T22:12:23.495000+01:00",
+    "temperature": 22.8953094482422
+  },
+  {
+    "event_id": "P-943754e4dddb940f33c28cb9",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T22:12:23.495000+01:00",
+    "temperature": 25.5980377197266
+  },
+  {
+    "event_id": "P-e56d451dbe4b0718fbd4622c",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T22:12:23.495000+01:00",
+    "temperature": 23.313591003418
+  },
+  {
+    "event_id": "P-1d2d69eb0cfd1dcf509622b3",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T22:12:23.495000+01:00",
+    "temperature": 22.691535949707
+  },
+  {
+    "event_id": "P-8150c4d678744bb1abd9594b",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T22:12:23.495000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-28813ee15f566d40ac562bcc",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T22:12:23.495000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-2c21690c6154ded41d550deb",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T22:12:20.870000+01:00",
+    "temperature": 24.7185821533203
+  },
+  {
+    "event_id": "P-25acb5bf67980686c92a109b",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T22:12:20.870000+01:00",
+    "temperature": 22.5199356079102
+  },
+  {
+    "event_id": "P-1aff25265146ce3a6847a92d",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T22:12:19.486000+01:00",
+    "temperature": 22.4770355224609
+  },
+  {
+    "event_id": "P-80a2a8a7e56d03dab5d012f7",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T22:12:19.486000+01:00",
+    "temperature": 23.1098175048828
+  },
+  {
+    "event_id": "P-2a9c1d2003d9239f1a05c3fa",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T22:12:19.486000+01:00",
+    "temperature": 23.4208450317383
+  },
+  {
+    "event_id": "P-0ae63982a30b8e01ac82be91",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T22:05:20.033000+01:00",
+    "temperature": 24.9438095092773
+  },
+  {
+    "event_id": "P-202bbf4680575e44f823e478",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T22:05:20.033000+01:00",
+    "temperature": 22.8738632202148
+  },
+  {
+    "event_id": "P-be0b0d8c05ca55832f9b46f2",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T22:05:20.033000+01:00",
+    "temperature": 24.4290008544922
+  },
+  {
+    "event_id": "P-8df20ed483954aea60bc51ed",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T22:05:20.033000+01:00",
+    "temperature": 22.3912353515625
+  },
+  {
+    "event_id": "P-cf37a85cf36598fe1393d817",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T22:05:14.528000+01:00",
+    "temperature": 23.5280914306641
+  },
+  {
+    "event_id": "P-43a208df041840e3a9dc0c58",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T22:05:14.528000+01:00",
+    "temperature": 22.8738632202148
+  },
+  {
+    "event_id": "P-5ec18a61fe642d20cbff83ac",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T22:05:14.528000+01:00",
+    "temperature": 22.6593627929688
+  },
+  {
+    "event_id": "P-e4db0a8724b02def371428af",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T22:05:14.528000+01:00",
+    "temperature": 23.8498458862305
+  },
+  {
+    "event_id": "P-2ce1aa0ea8662688a3733938",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T22:05:14.528000+01:00",
+    "temperature": 25.0188827514648
+  },
+  {
+    "event_id": "P-4271651c2c6ad2a7c3c2cc24",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T22:05:14.528000+01:00",
+    "temperature": 20.7181167602539
+  },
+  {
+    "event_id": "P-537f776f368c7e84c1631e74",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T22:05:14.528000+01:00",
+    "temperature": 25.22265625
+  },
+  {
+    "event_id": "P-5f4b0703aa211d0e53c516c5",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T22:05:10.511000+01:00",
+    "temperature": 23.2063369750977
+  },
+  {
+    "event_id": "P-16451997171f385dbd0890d9",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T22:05:10.511000+01:00",
+    "temperature": 24.7614822387695
+  },
+  {
+    "event_id": "P-5936eb4bcbe433fed6c700a2",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T22:05:10.511000+01:00",
+    "temperature": 22.2518081665039
+  },
+  {
+    "event_id": "P-d2c2ef9e27b5831891164576",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T22:05:10.511000+01:00",
+    "temperature": 21.8335266113281
+  },
+  {
+    "event_id": "P-632bef3c45c96fe6050caa95",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T22:05:08.003000+01:00",
+    "temperature": 26.0806655883789
+  },
+  {
+    "event_id": "P-d90692e51290fd02ccf3ef81",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T22:05:06.504000+01:00",
+    "temperature": 24.3324737548828
+  },
+  {
+    "event_id": "P-9fd01a941a92ca097dfa4039",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T22:05:06.504000+01:00",
+    "temperature": 26.5954742431641
+  },
+  {
+    "event_id": "P-ab055e66b4f7457c90e11260",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T22:05:06.504000+01:00",
+    "temperature": 24.4397277832031
+  },
+  {
+    "event_id": "P-3e4d3d74fad1caa2fa8efe34",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T22:05:06.504000+01:00",
+    "temperature": 27.0459213256836
+  },
+  {
+    "event_id": "P-fb9488c634ddac05a184e49c",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T22:05:06.504000+01:00",
+    "temperature": 24.5577011108398
+  },
+  {
+    "event_id": "P-56944a89ddde22d358cafce1",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T22:05:06.504000+01:00",
+    "temperature": 24.0
+  },
+  {
+    "event_id": "P-f05e4ba8f6ba90150c38e8f0",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T22:05:06.504000+01:00",
+    "temperature": 25.0832290649414
+  },
+  {
+    "event_id": "P-aca57e2935ae31107200b653",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T22:05:06.504000+01:00",
+    "temperature": 25.5122375488281
+  },
+  {
+    "event_id": "P-40878cb4224de046ba9a2db3",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T22:05:03.999000+01:00",
+    "temperature": 25.3084564208984
+  },
+  {
+    "event_id": "P-453a9525e68dd14ca639891a",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T22:05:03.999000+01:00",
+    "temperature": 22.1981811523438
+  },
+  {
+    "event_id": "P-ffa03356fed2e1b7f9c663ae",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T22:05:03.999000+01:00",
+    "temperature": 26.3809661865234
+  },
+  {
+    "event_id": "P-eb8801758993aa9f7325e2cb",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T22:05:03.999000+01:00",
+    "temperature": 26.0592193603516
+  },
+  {
+    "event_id": "P-020679db1cfa4ed712cc549a",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T22:05:03.999000+01:00",
+    "temperature": 26.7348937988281
+  },
+  {
+    "event_id": "P-031234f7f0f6b9bb33052de5",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 26.1664657592773
+  },
+  {
+    "event_id": "P-5dce7f16971f4f2320122cae",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 22.8095092773438
+  },
+  {
+    "event_id": "P-eb7f0c7c5ddfbc95b047fed1",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 22.5950088500977
+  },
+  {
+    "event_id": "P-c5ef66782a6c2a46eac0e124",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 22.5521087646484
+  },
+  {
+    "event_id": "P-ec4115cc493f89d0c19af26f",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 25.5229644775391
+  },
+  {
+    "event_id": "P-0a829ff03af7ed2fdd53dfc3",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 25.2333831787109
+  },
+  {
+    "event_id": "P-98f3a2f3f40dff73045f19ec",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 22.9382095336914
+  },
+  {
+    "event_id": "P-b716bd2ab0b9b27319d9e021",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 25.919792175293
+  },
+  {
+    "event_id": "P-2cfb5e67a7d1975ab5769ef1",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 26.1342926025391
+  },
+  {
+    "event_id": "P-349b88d7e0199d67944e543a",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 26.8850479125977
+  },
+  {
+    "event_id": "P-2d67de70709c14d0d3421369",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 23.3886642456055
+  },
+  {
+    "event_id": "P-10956a88cfc669fc88b02b78",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T22:05:02.494000+01:00",
+    "temperature": 23.8498458862305
+  },
+  {
+    "event_id": "P-677941ec44bed1f0eb9e5068",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T22:04:58.489000+01:00",
+    "temperature": 26.4345932006836
+  },
+  {
+    "event_id": "P-4d4ebfd260c7a50a6b1e12c2",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T22:02:27.776000+01:00",
+    "temperature": 23.0240097045898
+  },
+  {
+    "event_id": "P-5179cea25802dfc17317744b",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T22:02:26.214000+01:00",
+    "temperature": 24.6327743530273
+  },
+  {
+    "event_id": "P-7ba268d7d91f63722f0ca472",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T22:02:26.214000+01:00",
+    "temperature": 23.9034729003906
+  },
+  {
+    "event_id": "P-44ec2147a79348f82dec6503",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T22:02:26.214000+01:00",
+    "temperature": 24.9652557373047
+  },
+  {
+    "event_id": "P-8831bd26dbea167f6b6057a1",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T22:02:26.214000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-abcc31aa55f516b4b4605e5c",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T22:02:26.214000+01:00",
+    "temperature": 23.3457641601562
+  },
+  {
+    "event_id": "P-870c6b444634133b4decf87a",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T22:02:26.214000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-935b4bf4ec270da25afa87a6",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T22:02:26.214000+01:00",
+    "temperature": 23.4208450317383
+  },
+  {
+    "event_id": "P-359f32fa1bec4479e3a4ee40",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T22:02:26.214000+01:00",
+    "temperature": 22.9489364624023
+  },
+  {
+    "event_id": "P-b655fff7adc37beb22277b3a",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T22:02:26.214000+01:00",
+    "temperature": 22.8738632202148
+  },
+  {
+    "event_id": "P-76297630f3f5ece71c08d70d",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T22:02:23.758000+01:00",
+    "temperature": 23.4208450317383
+  },
+  {
+    "event_id": "P-149a263a4e3da1b3203c21ea",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T22:02:23.758000+01:00",
+    "temperature": 22.4770355224609
+  },
+  {
+    "event_id": "P-c2f87848ed6aba7cd488420b",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T22:02:23.758000+01:00",
+    "temperature": 24.8151016235352
+  },
+  {
+    "event_id": "P-e1b4a197662051f277af858c",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T22:02:22.208000+01:00",
+    "temperature": 25.6302108764648
+  },
+  {
+    "event_id": "P-2a5923352536a40037e0d9ec",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T22:02:22.208000+01:00",
+    "temperature": 23.302864074707
+  },
+  {
+    "event_id": "P-1e1dbee55765ac1f3f8d4a02",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T22:02:22.208000+01:00",
+    "temperature": 22.7451629638672
+  },
+  {
+    "event_id": "P-25b0eaddfa6bb5c68a93f225",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T22:02:22.208000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-c1559e7729ae83e7befd84fc",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T22:02:22.208000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-afffcfff5e71c35be764c187",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T22:02:22.208000+01:00",
+    "temperature": 22.4234085083008
+  },
+  {
+    "event_id": "P-174330ad35868ea54f4d6b4c",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T22:02:22.208000+01:00",
+    "temperature": 23.1419906616211
+  },
+  {
+    "event_id": "P-60fc692582209365e4ff0e6f",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T22:02:19.753000+01:00",
+    "temperature": 22.5413818359375
+  },
+  {
+    "event_id": "P-58bd601e35a5c6f924636886",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T22:02:18.204000+01:00",
+    "temperature": 23.4530181884766
+  },
+  {
+    "event_id": "P-a7cf816ffa54fa2d068237f3",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T21:55:19.026000+01:00",
+    "temperature": 24.9330825805664
+  },
+  {
+    "event_id": "P-06337e5e842d210325f6bff7",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T21:55:19.026000+01:00",
+    "temperature": 23.538818359375
+  },
+  {
+    "event_id": "P-2de7ee6aa009359e652f9667",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T21:55:19.026000+01:00",
+    "temperature": 24.4504547119141
+  },
+  {
+    "event_id": "P-e8c4391950c50ec39c34e46e",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T21:55:19.026000+01:00",
+    "temperature": 22.3590545654297
+  },
+  {
+    "event_id": "P-1a0d33bfdf7f75f889b67cd9",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T21:55:17.322000+01:00",
+    "temperature": 23.8820190429688
+  },
+  {
+    "event_id": "P-c1eaf2c43cf6dc972d97060c",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T21:55:17.322000+01:00",
+    "temperature": 23.538818359375
+  },
+  {
+    "event_id": "P-6a17d875191d0a573cbc549a",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T21:55:17.322000+01:00",
+    "temperature": 22.8953094482422
+  },
+  {
+    "event_id": "P-7d23ab02bc9aec49f3e76a3c",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T21:55:17.322000+01:00",
+    "temperature": 22.6808090209961
+  },
+  {
+    "event_id": "P-a67b72b37618f775720be661",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T21:55:13.314000+01:00",
+    "temperature": 25.0188827514648
+  },
+  {
+    "event_id": "P-28eb1dc09a7b777cb71b9afe",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T21:55:13.314000+01:00",
+    "temperature": 20.9004440307617
+  },
+  {
+    "event_id": "P-d1fc0f52b0c5edb7cb842e8d",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T21:55:13.314000+01:00",
+    "temperature": 25.2333831787109
+  },
+  {
+    "event_id": "P-e02bb5c7ec2261e694e0b279",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T21:55:13.314000+01:00",
+    "temperature": 23.2170639038086
+  },
+  {
+    "event_id": "P-b41735fcf535778ec59f625c",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T21:55:13.314000+01:00",
+    "temperature": 24.7829284667969
+  },
+  {
+    "event_id": "P-03622a630d360b95eb1a0c05",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T21:55:13.314000+01:00",
+    "temperature": 22.230354309082
+  },
+  {
+    "event_id": "P-264130b7487b9277b963ebce",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T21:55:13.314000+01:00",
+    "temperature": 21.7906265258789
+  },
+  {
+    "event_id": "P-036e777d5fcd68981015a6a9",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T21:55:07.007000+01:00",
+    "temperature": 26.1128387451172
+  },
+  {
+    "event_id": "P-c417df77ea86e2bbe80aa96f",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 24.8043823242188
+  },
+  {
+    "event_id": "P-b53fc3808ca5d9d58be7765f",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 26.6169204711914
+  },
+  {
+    "event_id": "P-ebe5677aaff587df5ea3dc5e",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 24.5040740966797
+  },
+  {
+    "event_id": "P-71c4c9091a5aaf2b2d617a91",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 27.0673751831055
+  },
+  {
+    "event_id": "P-98d91dc6d3cc390694c45333",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 24.5469741821289
+  },
+  {
+    "event_id": "P-c07cb3aa97c490bbf2e0a64a",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 23.9892730712891
+  },
+  {
+    "event_id": "P-1386aae61a63c32ba6aeaaa7",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 25.1154098510742
+  },
+  {
+    "event_id": "P-8a7670fdf706c98d94aa5407",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 25.5444107055664
+  },
+  {
+    "event_id": "P-c10fc44d18ad78efbf5f661d",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 26.1664657592773
+  },
+  {
+    "event_id": "P-4d27891a47e31a39dbc177d7",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 22.7987899780273
+  },
+  {
+    "event_id": "P-31ec0e9435b101d0bafe0d50",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 22.5842819213867
+  },
+  {
+    "event_id": "P-836fac18430a762d1d3fa6c8",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T21:55:05.289000+01:00",
+    "temperature": 22.5199356079102
+  },
+  {
+    "event_id": "P-2b89a9fdc06d762e7b159270",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T21:55:03.003000+01:00",
+    "temperature": 25.3191833496094
+  },
+  {
+    "event_id": "P-5e66b6d056c403d9583bf394",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T21:55:03.003000+01:00",
+    "temperature": 22.9596633911133
+  },
+  {
+    "event_id": "P-ab42622dc44bf1520f924f66",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T21:55:03.003000+01:00",
+    "temperature": 26.3595199584961
+  },
+  {
+    "event_id": "P-45a096b7fbf40c5ef35f9c77",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T21:55:03.003000+01:00",
+    "temperature": 26.7134475708008
+  },
+  {
+    "event_id": "P-ef2632c9fa733316862bddd5",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T21:55:03.003000+01:00",
+    "temperature": 26.1128387451172
+  },
+  {
+    "event_id": "P-606ef76d12ad5c9d6f397c41",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T21:55:01.280000+01:00",
+    "temperature": 25.5229644775391
+  },
+  {
+    "event_id": "P-d8435e09dd3d3e5cbae34786",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T21:55:01.280000+01:00",
+    "temperature": 25.2441101074219
+  },
+  {
+    "event_id": "P-e93129ef4c4291bb314d699c",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T21:55:01.280000+01:00",
+    "temperature": 23.1419906616211
+  },
+  {
+    "event_id": "P-fb18be16e5b9ed19fe674140",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T21:55:01.280000+01:00",
+    "temperature": 25.9412384033203
+  },
+  {
+    "event_id": "P-c742ef600ae8cab2f8cb9705",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T21:55:01.280000+01:00",
+    "temperature": 26.1664657592773
+  },
+  {
+    "event_id": "P-6d9bd6054eceaf76bbfada30",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T21:55:01.280000+01:00",
+    "temperature": 26.9279479980469
+  },
+  {
+    "event_id": "P-3f5b8cd38eb4a97e9f5c879e",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T21:55:01.280000+01:00",
+    "temperature": 23.4530181884766
+  },
+  {
+    "event_id": "P-b530c83bf4fe04ead51e0a06",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T21:55:01.280000+01:00",
+    "temperature": 23.8605728149414
+  },
+  {
+    "event_id": "P-874825df7dea5243f7a1ec41",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T21:54:57.269000+01:00",
+    "temperature": 26.4345932006836
+  },
+  {
+    "event_id": "P-c0abab052fe3e896c9182a2f",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T21:52:26.744000+01:00",
+    "temperature": 23.8498458862305
+  },
+  {
+    "event_id": "P-5dc1e6100c4662ffbab6e8b6",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T21:52:26.744000+01:00",
+    "temperature": 23.8820190429688
+  },
+  {
+    "event_id": "P-deb791925648d6a24e559a12",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 24.6649551391602
+  },
+  {
+    "event_id": "P-9b142d619cb7a06a521ece93",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 24.3217468261719
+  },
+  {
+    "event_id": "P-d1b34939711ced19c86d4ed4",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 24.9330825805664
+  },
+  {
+    "event_id": "P-3d8c721b0f8c8177a6998416",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-2e2a7f1a03f1eb9680b62301",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 23.3350448608398
+  },
+  {
+    "event_id": "P-5605957cc4ce4a5a90573859",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-507a65597e0d536a3fa14c2a",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 23.3993911743164
+  },
+  {
+    "event_id": "P-9168649a123c426678cc879d",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 22.9596633911133
+  },
+  {
+    "event_id": "P-44836e4bb9834fd651639b4b",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 22.9167633056641
+  },
+  {
+    "event_id": "P-37b55fff1788af8a428430d9",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 25.6623840332031
+  },
+  {
+    "event_id": "P-e923f92db2359c863252b24b",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 23.2706909179688
+  },
+  {
+    "event_id": "P-3e6121ebc630acc9cb7ff7bd",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 22.7987899780273
+  },
+  {
+    "event_id": "P-00be7a523a1324c69dffdbea",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-620fd58e8b8a603e87efbfa8",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T21:52:24.241000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-84b8e2af4039eb2092cc9ab7",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T21:52:22.741000+01:00",
+    "temperature": 22.7344360351562
+  },
+  {
+    "event_id": "P-a948859ab0784dba71a3bb87",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T21:52:22.741000+01:00",
+    "temperature": 24.8043823242188
+  },
+  {
+    "event_id": "P-beceeaab986db6d0e7e6d89f",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T21:52:22.741000+01:00",
+    "temperature": 22.5842819213867
+  },
+  {
+    "event_id": "P-d3caa5fde38046e8942c7ae2",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T21:52:20.236000+01:00",
+    "temperature": 22.4126815795898
+  },
+  {
+    "event_id": "P-49cca4541b7298425bf354a2",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T21:52:20.236000+01:00",
+    "temperature": 23.1848907470703
+  },
+  {
+    "event_id": "P-352ff9ca41fadb57d41a7849",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T21:52:20.236000+01:00",
+    "temperature": 23.4744644165039
+  },
+  {
+    "event_id": "P-bdf4595869711fd2e474f056",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T21:45:18.106000+01:00",
+    "temperature": 24.9759826660156
+  },
+  {
+    "event_id": "P-60f6c4b164cf8be40c5d9840",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T21:45:18.106000+01:00",
+    "temperature": 23.0669174194336
+  },
+  {
+    "event_id": "P-c8ff6d6441e0e48e774a0d8b",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T21:45:18.106000+01:00",
+    "temperature": 24.4290008544922
+  },
+  {
+    "event_id": "P-e94edb390cb8c45123f1a09a",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T21:45:18.106000+01:00",
+    "temperature": 22.4126815795898
+  },
+  {
+    "event_id": "P-e77e6ff1677acb9d09b1206c",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T21:45:15.319000+01:00",
+    "temperature": 23.9034729003906
+  },
+  {
+    "event_id": "P-a046613daec5cc4ad757ea04",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T21:45:15.319000+01:00",
+    "temperature": 23.538818359375
+  },
+  {
+    "event_id": "P-de9a6365194dc7efa0241d22",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T21:45:15.319000+01:00",
+    "temperature": 22.927490234375
+  },
+  {
+    "event_id": "P-0c648c7a8dc886237788f033",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T21:45:15.319000+01:00",
+    "temperature": 22.6593627929688
+  },
+  {
+    "event_id": "P-38c489e67d17f6c0f825fb53",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T21:45:15.319000+01:00",
+    "temperature": 25.0403289794922
+  },
+  {
+    "event_id": "P-d3fab9aeadc505a25efe5bb7",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T21:45:15.319000+01:00",
+    "temperature": 20.7717437744141
+  },
+  {
+    "event_id": "P-27e1d83e3c2378150059f2bb",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T21:45:15.319000+01:00",
+    "temperature": 25.2441101074219
+  },
+  {
+    "event_id": "P-f684df91877f7ad98131b5b3",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T21:45:11.311000+01:00",
+    "temperature": 23.2492370605469
+  },
+  {
+    "event_id": "P-ff87e53991a07ba7f6899ef2",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T21:45:11.311000+01:00",
+    "temperature": 24.8043823242188
+  },
+  {
+    "event_id": "P-c2999b8735518771a4b79398",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T21:45:11.311000+01:00",
+    "temperature": 22.2732543945312
+  },
+  {
+    "event_id": "P-4203aa7ceaea28b7a30d2b8e",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T21:45:11.311000+01:00",
+    "temperature": 21.8442535400391
+  },
+  {
+    "event_id": "P-5c1f420d97c68172818fad16",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T21:45:07.297000+01:00",
+    "temperature": 24.6006011962891
+  },
+  {
+    "event_id": "P-76916cb7763f0c651e8e7e7b",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T21:45:07.297000+01:00",
+    "temperature": 26.6490936279297
+  },
+  {
+    "event_id": "P-704e341314f5b0e6319a71bf",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T21:45:07.297000+01:00",
+    "temperature": 24.4933547973633
+  },
+  {
+    "event_id": "P-da016bbab6c12e31e2c1f931",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T21:45:07.297000+01:00",
+    "temperature": 27.0673751831055
+  },
+  {
+    "event_id": "P-296481ccd42961378ec60f98",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T21:45:06.070000+01:00",
+    "temperature": 26.1128387451172
+  },
+  {
+    "event_id": "P-809a7c8a42a0df8874b5adce",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T21:45:06.070000+01:00",
+    "temperature": 25.3191833496094
+  },
+  {
+    "event_id": "P-eaf420e8c108208fffd35af3",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T21:45:06.070000+01:00",
+    "temperature": 22.241081237793
+  },
+  {
+    "event_id": "P-e25b907c06dfd38b919e9789",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T21:45:06.070000+01:00",
+    "temperature": 26.295166015625
+  },
+  {
+    "event_id": "P-1e2482ff12634524acddfcc9",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 24.5791549682617
+  },
+  {
+    "event_id": "P-9667bda25d1002ba3b577b6d",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 24.0107192993164
+  },
+  {
+    "event_id": "P-7d5adaf4a761008f1727606e",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 25.1154098510742
+  },
+  {
+    "event_id": "P-1401b511270ce0854c8413d2",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 25.5765838623047
+  },
+  {
+    "event_id": "P-868d0e1aff825821c0d4015f",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 26.0806655883789
+  },
+  {
+    "event_id": "P-9e416be9f3a7fb7ae70f45cf",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 22.8202362060547
+  },
+  {
+    "event_id": "P-ed66258edde0740afda28195",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 22.6057357788086
+  },
+  {
+    "event_id": "P-c8563319689cc8e71712be3c",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 22.5950088500977
+  },
+  {
+    "event_id": "P-0da0351d4be8c3d649ba3cea",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 25.5229644775391
+  },
+  {
+    "event_id": "P-cb72e3fae41eb09d73a3bbbc",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 25.2441101074219
+  },
+  {
+    "event_id": "P-13ebdd2c98c53d8353d81cde",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 22.8953094482422
+  },
+  {
+    "event_id": "P-0b76c6633262da8a27bae728",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 25.9841384887695
+  },
+  {
+    "event_id": "P-0eab35e4b6e68717b1c9d3af",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T21:45:03.291000+01:00",
+    "temperature": 26.1879196166992
+  },
+  {
+    "event_id": "P-7d2ed91e0a1ed8b1a948942d",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T21:45:02.065000+01:00",
+    "temperature": 26.6812744140625
+  },
+  {
+    "event_id": "P-c9e63b7fdd985ee3086b33db",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T21:45:02.065000+01:00",
+    "temperature": 26.1342926025391
+  },
+  {
+    "event_id": "P-0c9ac895abb9e84da993a3d2",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T21:44:59.279000+01:00",
+    "temperature": 26.9601211547852
+  },
+  {
+    "event_id": "P-3d99cf46b746154801f95f9d",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T21:44:59.279000+01:00",
+    "temperature": 23.8605728149414
+  },
+  {
+    "event_id": "P-228bcee83757e15686a2a90c",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T21:44:59.279000+01:00",
+    "temperature": 23.3779449462891
+  },
+  {
+    "event_id": "P-92b8be90b6a533a157629eb4",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T21:44:59.279000+01:00",
+    "temperature": 26.1771926879883
+  },
+  {
+    "event_id": "P-252c0958e8325c7ee0b162f8",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T21:42:26.968000+01:00",
+    "temperature": 24.6542282104492
+  },
+  {
+    "event_id": "P-d1c5ef79bf545a8706f2f1f3",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T21:42:26.968000+01:00",
+    "temperature": 24.3539276123047
+  },
+  {
+    "event_id": "P-63efc07036fab92609a39ea6",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T21:42:26.968000+01:00",
+    "temperature": 24.9545288085938
+  },
+  {
+    "event_id": "P-5fb214eb0462b61b13b3b695",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T21:42:26.968000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-63e1cbb38044a8c0fece776a",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T21:42:26.968000+01:00",
+    "temperature": 23.3564910888672
+  },
+  {
+    "event_id": "P-134b0ad79cbf97d47dde6831",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T21:42:25.832000+01:00",
+    "temperature": 24.1823272705078
+  },
+  {
+    "event_id": "P-bb8bb7fd4c2d84bd2b1bc717",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T21:42:25.832000+01:00",
+    "temperature": 23.9892730712891
+  },
+  {
+    "event_id": "P-4620677071f5d11ca07423a8",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T21:42:22.952000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-c9be589c3659015ab436ff96",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T21:42:22.952000+01:00",
+    "temperature": 23.4422912597656
+  },
+  {
+    "event_id": "P-a078b3cf6c2357273d8dffa4",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T21:42:22.952000+01:00",
+    "temperature": 22.9703903198242
+  },
+  {
+    "event_id": "P-4f4b1a44a8decd550a49f47b",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T21:42:22.952000+01:00",
+    "temperature": 22.9167633056641
+  },
+  {
+    "event_id": "P-0590a7129852421e295bae76",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T21:42:22.952000+01:00",
+    "temperature": 25.6945648193359
+  },
+  {
+    "event_id": "P-f4cd7c9e87900a933c981631",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T21:42:22.952000+01:00",
+    "temperature": 23.3350448608398
+  },
+  {
+    "event_id": "P-ad33ad4df01aa72e4831ecc9",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T21:42:22.952000+01:00",
+    "temperature": 22.8095092773438
+  },
+  {
+    "event_id": "P-c3492d03d9ac50ab32383dc8",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T21:42:22.952000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-a3592bf4dfae910a0856d9db",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T21:42:22.952000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-e16901d6728bd7604483460f",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T21:42:22.952000+01:00",
+    "temperature": 22.3268814086914
+  },
+  {
+    "event_id": "P-83801f301422898e7ff993c9",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T21:42:21.806000+01:00",
+    "temperature": 22.8095092773438
+  },
+  {
+    "event_id": "P-a309f619f3a8a245e72fc8bf",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T21:42:21.806000+01:00",
+    "temperature": 24.7936553955078
+  },
+  {
+    "event_id": "P-028eee0b55cdc37db2c9b8b7",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T21:42:21.806000+01:00",
+    "temperature": 22.5413818359375
+  },
+  {
+    "event_id": "P-2386ef72b6b9a12fc4b269e3",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T21:42:18.949000+01:00",
+    "temperature": 23.152717590332
+  },
+  {
+    "event_id": "P-1d100295f96cecbf4c9e4521",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T21:42:18.949000+01:00",
+    "temperature": 23.4422912597656
+  },
+  {
+    "event_id": "P-d12e79df35fe856be63fbf5a",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T21:35:21.058000+01:00",
+    "temperature": 25.0081558227539
+  },
+  {
+    "event_id": "P-e31d4bc696e3edfe226a112f",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T21:35:21.058000+01:00",
+    "temperature": 22.7237091064453
+  },
+  {
+    "event_id": "P-29118cbe42e0e934af57d428",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T21:35:21.058000+01:00",
+    "temperature": 24.4182739257812
+  },
+  {
+    "event_id": "P-3b71e6a2c15f5957a6a7bd52",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T21:35:21.058000+01:00",
+    "temperature": 22.3483352661133
+  },
+  {
+    "event_id": "P-2fdc9cf4e468b3263b677d4c",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T21:35:18.013000+01:00",
+    "temperature": 23.5817184448242
+  },
+  {
+    "event_id": "P-359b58ec23467a69fb87020b",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T21:35:18.013000+01:00",
+    "temperature": 22.927490234375
+  },
+  {
+    "event_id": "P-633c2e6e48241044d47c1bf6",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T21:35:18.013000+01:00",
+    "temperature": 22.6271820068359
+  },
+  {
+    "event_id": "P-ddc3d2e7e2a5305e5b923223",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T21:35:18.013000+01:00",
+    "temperature": 23.924919128418
+  },
+  {
+    "event_id": "P-16707646ed55e0cf1286e085",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T21:35:14.005000+01:00",
+    "temperature": 25.072509765625
+  },
+  {
+    "event_id": "P-a207855e1f14390cd17cc2dc",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T21:35:14.005000+01:00",
+    "temperature": 20.6752166748047
+  },
+  {
+    "event_id": "P-daadb616a48cf3e1c26f3899",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T21:35:14.005000+01:00",
+    "temperature": 25.2548370361328
+  },
+  {
+    "event_id": "P-84abe0ddb74c5f466064c3ec",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T21:35:14.005000+01:00",
+    "temperature": 23.2706909179688
+  },
+  {
+    "event_id": "P-8c1241d6b55936391d2f3443",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T21:35:14.005000+01:00",
+    "temperature": 24.8258285522461
+  },
+  {
+    "event_id": "P-5ce89943bb37b8d9eb98593c",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T21:35:14.005000+01:00",
+    "temperature": 22.2625350952148
+  },
+  {
+    "event_id": "P-d6ed5377f29a52e46013686b",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T21:35:14.005000+01:00",
+    "temperature": 21.8764266967773
+  },
+  {
+    "event_id": "P-cf1521d1e632289b686a5299",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T21:35:05.989000+01:00",
+    "temperature": 24.836555480957
+  },
+  {
+    "event_id": "P-3e88c2d3a3be701916acc18f",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T21:35:05.989000+01:00",
+    "temperature": 26.6812744140625
+  },
+  {
+    "event_id": "P-4534e6f11e917f67e1de8693",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T21:35:05.989000+01:00",
+    "temperature": 24.5362548828125
+  },
+  {
+    "event_id": "P-932e016bce33be01e6d23a9a",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T21:35:05.989000+01:00",
+    "temperature": 27.1102752685547
+  },
+  {
+    "event_id": "P-b411245b7c5384f6136d7ebb",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T21:35:05.989000+01:00",
+    "temperature": 24.5898742675781
+  },
+  {
+    "event_id": "P-ae101c6b29a93bd994c3485c",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T21:35:05.989000+01:00",
+    "temperature": 24.0
+  },
+  {
+    "event_id": "P-b84891e44567df9b1639c897",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T21:35:05.989000+01:00",
+    "temperature": 25.1475830078125
+  },
+  {
+    "event_id": "P-830a92d1998ad0192e36946f",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T21:35:05.989000+01:00",
+    "temperature": 25.6087646484375
+  },
+  {
+    "event_id": "P-be08bd626914a108f5b8cd34",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T21:35:05.989000+01:00",
+    "temperature": 26.1342926025391
+  },
+  {
+    "event_id": "P-ee133ebef464474fcdf75da1",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T21:35:05.026000+01:00",
+    "temperature": 26.1128387451172
+  },
+  {
+    "event_id": "P-b9e6edbe5579d48f2a3d3586",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T21:35:05.026000+01:00",
+    "temperature": 25.3835372924805
+  },
+  {
+    "event_id": "P-457440bdd2dd743b5211b60f",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T21:35:05.026000+01:00",
+    "temperature": 21.8978805541992
+  },
+  {
+    "event_id": "P-c1012e73484f865549cd33d9",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T21:35:05.026000+01:00",
+    "temperature": 26.2093658447266
+  },
+  {
+    "event_id": "P-816ee736554e08b6235d8d90",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T21:35:05.026000+01:00",
+    "temperature": 26.1342926025391
+  },
+  {
+    "event_id": "P-0e619faa6800ee8828da8d3f",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T21:35:05.026000+01:00",
+    "temperature": 26.6598205566406
+  },
+  {
+    "event_id": "P-5de318cee344b3fd39e8199a",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T21:35:01.985000+01:00",
+    "temperature": 22.8202362060547
+  },
+  {
+    "event_id": "P-04f2e86af6bedcaf0e62b24e",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T21:35:01.985000+01:00",
+    "temperature": 22.6057357788086
+  },
+  {
+    "event_id": "P-487d05dd5090f67cbc2a52aa",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T21:35:01.985000+01:00",
+    "temperature": 22.6271820068359
+  },
+  {
+    "event_id": "P-fe3bd1861c3b02c5cee6bf17",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T21:35:01.985000+01:00",
+    "temperature": 25.5336837768555
+  },
+  {
+    "event_id": "P-2b6ac9a5acff30fdc7eb8d7e",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T21:35:01.985000+01:00",
+    "temperature": 25.2762832641602
+  },
+  {
+    "event_id": "P-2f76ae24e08478bb8c605f82",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T21:35:01.985000+01:00",
+    "temperature": 22.7129821777344
+  },
+  {
+    "event_id": "P-0cbe0d3b4331c13dd5b99227",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T21:35:01.985000+01:00",
+    "temperature": 26.2308197021484
+  },
+  {
+    "event_id": "P-5e69c1ed339b0bbe518258fe",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T21:35:01.985000+01:00",
+    "temperature": 25.9948654174805
+  },
+  {
+    "event_id": "P-037e8d9e05f68ab1c994bfe6",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T21:35:01.985000+01:00",
+    "temperature": 26.992301940918
+  },
+  {
+    "event_id": "P-424021776ec2dcc0c02f9035",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T21:35:01.985000+01:00",
+    "temperature": 23.8927459716797
+  },
+  {
+    "event_id": "P-2ce7b7b4761faddee08a9acf",
+    "device_id": "335544455",
+    "timestamp": "2021-12-31T21:35:01.985000+01:00",
+    "temperature": 23.3564910888672
+  },
+  {
+    "event_id": "P-3f973a9cb304244dec0fc12f",
+    "device_id": "335544977",
+    "timestamp": "2021-12-31T21:34:57.976000+01:00",
+    "temperature": 26.1986389160156
+  },
+  {
+    "event_id": "P-db87a03df52148ca0d661c59",
+    "device_id": "335545129",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": 24.6542282104492
+  },
+  {
+    "event_id": "P-c1978b378781aea1de60ed1b",
+    "device_id": "335544948",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": 24.3324737548828
+  },
+  {
+    "event_id": "P-c7c0fb0c7309c4c8c22fb8cf",
+    "device_id": "335545128",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": 24.9759826660156
+  },
+  {
+    "event_id": "P-faf8a18b5e00e79cc585af37",
+    "device_id": "335544863",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": -4.64880424087138e-07
+  },
+  {
+    "event_id": "P-b1c2ebc71c39d7016c212f63",
+    "device_id": "335544720",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": 23.3564910888672
+  },
+  {
+    "event_id": "P-7947e1a9c6dfa842b074daa5",
+    "device_id": "335544823",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": 5.593908854336891e+64
+  },
+  {
+    "event_id": "P-2150e082b0e02a13cf956f5c",
+    "device_id": "335544692",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": 23.4744644165039
+  },
+  {
+    "event_id": "P-9970e7a41fc344e106580930",
+    "device_id": "335544830",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": 22.9811096191406
+  },
+  {
+    "event_id": "P-b843c7c44c8a496925c066dd",
+    "device_id": "335545091",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": 22.8738632202148
+  },
+  {
+    "event_id": "P-ed18b4fecad98655d00a205d",
+    "device_id": "335545020",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": 25.7160110473633
+  },
+  {
+    "event_id": "P-62fa5142cc7955b04bb29bf4",
+    "device_id": "335544699",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": 23.3457641601562
+  },
+  {
+    "event_id": "P-161d19afb0c7e263f350f1df",
+    "device_id": "335544858",
+    "timestamp": "2021-12-31T21:32:25.486000+01:00",
+    "temperature": 22.8416900634766
+  },
+  {
+    "event_id": "P-c081f7a0d5dd80c54e62cfd6",
+    "device_id": "335544685",
+    "timestamp": "2021-12-31T21:32:24.693000+01:00",
+    "temperature": 24.1823272705078
+  },
+  {
+    "event_id": "P-e9d5efb847eccccac442443e",
+    "device_id": "335544941",
+    "timestamp": "2021-12-31T21:32:24.693000+01:00",
+    "temperature": 24.0107192993164
+  },
+  {
+    "event_id": "P-0a3364252222b0a146eeaebc",
+    "device_id": "335544931",
+    "timestamp": "2021-12-31T21:32:24.693000+01:00",
+    "temperature": 22.8416900634766
+  },
+  {
+    "event_id": "P-90c4859c10abc3c906372ee7",
+    "device_id": "335545056",
+    "timestamp": "2021-12-31T21:32:21.480000+01:00",
+    "temperature": -1.4875157466466896e-193
+  },
+  {
+    "event_id": "P-9cabf6f5b495a3ef405b2798",
+    "device_id": "335545055",
+    "timestamp": "2021-12-31T21:32:21.480000+01:00",
+    "temperature": 1.61637680223423e-115
+  },
+  {
+    "event_id": "P-fa8e7e998c932de28f94a841",
+    "device_id": "335544721",
+    "timestamp": "2021-12-31T21:32:21.480000+01:00",
+    "temperature": 22.2732543945312
+  },
+  {
+    "event_id": "P-578fd621750b6c8a7dba061c",
+    "device_id": "335544857",
+    "timestamp": "2021-12-31T21:32:21.480000+01:00",
+    "temperature": 23.1419906616211
+  },
+  {
+    "event_id": "P-76b37a3dea26e68bba0ea4e4",
+    "device_id": "335544838",
+    "timestamp": "2021-12-31T21:32:21.480000+01:00",
+    "temperature": 23.4530181884766
+  },
+  {
+    "event_id": "P-7258e63259bca1b34783d0b6",
+    "device_id": "335544934",
+    "timestamp": "2021-12-31T21:32:20.684000+01:00",
+    "temperature": 24.7722015380859
+  },
+  {
+    "event_id": "P-bf37dc9948ff6c4df8fd7298",
+    "device_id": "335545087",
+    "timestamp": "2021-12-31T21:32:20.684000+01:00",
+    "temperature": 22.5628356933594
+  },
+  {
+    "event_id": "P-2b07e3c1c3609541db888958",
+    "device_id": "335544575",
+    "timestamp": "2021-12-31T21:25:19.753000+01:00",
+    "temperature": 25.0403289794922
+  },
+  {
+    "event_id": "P-ae01e1fa3b11801a0d6e6b4f",
+    "device_id": "335544547",
+    "timestamp": "2021-12-31T21:25:19.753000+01:00",
+    "temperature": 22.691535949707
+  },
+  {
+    "event_id": "P-aae86a81ff56d620808dc533",
+    "device_id": "335544542",
+    "timestamp": "2021-12-31T21:25:19.753000+01:00",
+    "temperature": 24.4397277832031
+  },
+  {
+    "event_id": "P-6cec8a9e3e314788b3e0d87b",
+    "device_id": "335544522",
+    "timestamp": "2021-12-31T21:25:19.753000+01:00",
+    "temperature": 22.2947082519531
+  },
+  {
+    "event_id": "P-c57672dbf7d36fcc976b3269",
+    "device_id": "335544660",
+    "timestamp": "2021-12-31T21:25:16.490000+01:00",
+    "temperature": 23.9141998291016
+  },
+  {
+    "event_id": "P-77327f0dba6cc0b15591ce78",
+    "device_id": "335544639",
+    "timestamp": "2021-12-31T21:25:16.490000+01:00",
+    "temperature": 23.5495452880859
+  },
+  {
+    "event_id": "P-baa788e2eface3caf435706f",
+    "device_id": "335544628",
+    "timestamp": "2021-12-31T21:25:16.490000+01:00",
+    "temperature": 22.927490234375
+  },
+  {
+    "event_id": "P-27b63d4a5fdf2650e0f6eb9d",
+    "device_id": "335544605",
+    "timestamp": "2021-12-31T21:25:16.490000+01:00",
+    "temperature": 22.6271820068359
+  },
+  {
+    "event_id": "P-67d3207dbc16ebaeb9d73012",
+    "device_id": "335544472",
+    "timestamp": "2021-12-31T21:25:12.479000+01:00",
+    "temperature": 25.0939559936523
+  },
+  {
+    "event_id": "P-7a2f8416dd62cf127c123212",
+    "device_id": "335544461",
+    "timestamp": "2021-12-31T21:25:12.479000+01:00",
+    "temperature": 20.6859436035156
+  },
+  {
+    "event_id": "P-616e578bf906fa4fed272983",
+    "device_id": "335544458",
+    "timestamp": "2021-12-31T21:25:12.479000+01:00",
+    "temperature": 25.2762832641602
+  },
+  {
+    "event_id": "P-5505f511b5b39b842a3525e9",
+    "device_id": "335544770",
+    "timestamp": "2021-12-31T21:25:12.479000+01:00",
+    "temperature": 23.2814178466797
+  },
+  {
+    "event_id": "P-38d3a7372c6895e673dfeacd",
+    "device_id": "335544747",
+    "timestamp": "2021-12-31T21:25:12.479000+01:00",
+    "temperature": 24.847282409668
+  },
+  {
+    "event_id": "P-24840e8f77e7bede586d9f92",
+    "device_id": "335544739",
+    "timestamp": "2021-12-31T21:25:12.479000+01:00",
+    "temperature": 22.2947082519531
+  },
+  {
+    "event_id": "P-bed1cef0422bfbb72edb55ef",
+    "device_id": "335544736",
+    "timestamp": "2021-12-31T21:25:12.479000+01:00",
+    "temperature": 21.8871536254883
+  },
+  {
+    "event_id": "P-c9785e35e5760d4db327379e",
+    "device_id": "335544613",
+    "timestamp": "2021-12-31T21:25:08.463000+01:00",
+    "temperature": 25.1368560791016
+  },
+  {
+    "event_id": "P-4673261358bd6239a90ef916",
+    "device_id": "335544517",
+    "timestamp": "2021-12-31T21:25:08.463000+01:00",
+    "temperature": 26.7241744995117
+  },
+  {
+    "event_id": "P-b618380ede4f5db604fd9a19",
+    "device_id": "335544506",
+    "timestamp": "2021-12-31T21:25:07.722000+01:00",
+    "temperature": 26.1128387451172
+  },
+  {
+    "event_id": "P-00f4135c33582bb772b4c804",
+    "device_id": "335544764",
+    "timestamp": "2021-12-31T21:25:04.446000+01:00",
+    "temperature": 24.5684280395508
+  },
+  {
+    "event_id": "P-9383f8275c8725e35c6a858b",
+    "device_id": "335544811",
+    "timestamp": "2021-12-31T21:25:04.446000+01:00",
+    "temperature": 27.1317291259766
+  },
+  {
+    "event_id": "P-85c377f9c1b9c04c3135a6dc",
+    "device_id": "335544499",
+    "timestamp": "2021-12-31T21:25:04.446000+01:00",
+    "temperature": 24.6006011962891
+  },
+  {
+    "event_id": "P-4f478234d45b3a121353c1c3",
+    "device_id": "335544979",
+    "timestamp": "2021-12-31T21:25:04.446000+01:00",
+    "temperature": 24.0214462280273
+  },
+  {
+    "event_id": "P-6e9d302cfa588be4bc438b87",
+    "device_id": "335544672",
+    "timestamp": "2021-12-31T21:25:04.446000+01:00",
+    "temperature": 25.1904830932617
+  },
+  {
+    "event_id": "P-e1bb9bd14003bf3dc56aabc5",
+    "device_id": "335544655",
+    "timestamp": "2021-12-31T21:25:04.446000+01:00",
+    "temperature": 25.6516647338867
+  },
+  {
+    "event_id": "P-ed252ae5d366bbc2f26efd0b",
+    "device_id": "335544648",
+    "timestamp": "2021-12-31T21:25:04.446000+01:00",
+    "temperature": 26.2093658447266
+  },
+  {
+    "event_id": "P-1fcaa9fb4bee6b9084b157df",
+    "device_id": "335544791",
+    "timestamp": "2021-12-31T21:25:04.446000+01:00",
+    "temperature": 22.6164627075195
+  },
+  {
+    "event_id": "P-79621a42518631bc1c2be744",
+    "device_id": "335544790",
+    "timestamp": "2021-12-31T21:25:04.446000+01:00",
+    "temperature": 22.6379089355469
+  },
+  {
+    "event_id": "P-1afb64ba2fdbb01b8cbf48b4",
+    "device_id": "335544792",
+    "timestamp": "2021-12-31T21:25:04.446000+01:00",
+    "temperature": 22.8309631347656
+  },
+  {
+    "event_id": "P-1c8d7aa24518c74c6b7fd61d",
+    "device_id": "335544479",
+    "timestamp": "2021-12-31T21:25:04.446000+01:00",
+    "temperature": 25.5336837768555
+  },
+  {
+    "event_id": "P-27f989af4cb2f4a0e48f0eb8",
+    "device_id": "335544488",
+    "timestamp": "2021-12-31T21:25:03.717000+01:00",
+    "temperature": 25.4157104492188
+  },
+  {
+    "event_id": "P-ed4235dd6e3abb14b641de22",
+    "device_id": "335544554",
+    "timestamp": "2021-12-31T21:25:03.717000+01:00",
+    "temperature": 21.8978805541992
+  },
+  {
+    "event_id": "P-be6b8d0e91b0fcc04176eafd",
+    "device_id": "335544569",
+    "timestamp": "2021-12-31T21:25:03.717000+01:00",
+    "temperature": 26.4882202148438
+  },
+  {
+    "event_id": "P-f8c2ecab39fde05719de9b47",
+    "device_id": "335544563",
+    "timestamp": "2021-12-31T21:25:03.717000+01:00",
+    "temperature": 26.6383743286133
+  },
+  {
+    "event_id": "P-5fd39d28a7dc0f8e0d29fabf",
+    "device_id": "335544557",
+    "timestamp": "2021-12-31T21:25:03.717000+01:00",
+    "temperature": 26.1342926025391
+  },
+  {
+    "event_id": "P-50818d9e5ac1c10da62b8d61",
+    "device_id": "335544812",
+    "timestamp": "2021-12-31T21:25:00.444000+01:00",
+    "temperature": 25.2870101928711
+  },
+  {
+    "event_id": "P-e4a1d33e707428684b5eed34",
+    "device_id": "335544529",
+    "timestamp": "2021-12-31T21:25:00.444000+01:00",
+    "temperature": 22.7129821777344
+  },
+  {
+    "event_id": "P-e4dfeb4ae2a6363709780caf",
+    "device_id": "335544750",
+    "timestamp": "2021-12-31T21:25:00.444000+01:00",
+    "temperature": 26.0270385742188
+  },
+  {
+    "event_id": "P-468414597d06d4181c71b990",
+    "device_id": "335544491",
+    "timestamp": "2021-12-31T21:25:00.444000+01:00",
+    "temperature": 26.2737197875977
+  },
+  {
+    "event_id": "P-8b98078b972108e619015c23",
+    "device_id": "335544532",
+    "timestamp": "2021-12-31T21:25:00.444000+01:00",
+    "temperature": 27.0244750976562
+  },
+  {
+    "event_id": "P-af5313af3bff7869724c428b",
+    "device_id": "335545134",
+    "timestamp": "2021-12-31T21:25:00.444000+01:00",
+    "temperature": 23.8927459716797
+  }
+]
